@@ -385,6 +385,7 @@
           <a href="#home" data-nav="home" aria-current="page">Home</a>
           <a href="#gift-ideas" data-nav="gift-ideas">Gift Ideas</a>
           <a href="#coras-favorites" data-nav="coras-favorites">Cora&rsquo;s Favorites</a>
+          <a href="#nye-lookbook" data-nav="nye-lookbook">NYE Lookbook</a>
           <a href="#get-in-touch" data-nav="inquiry">Get in Touch</a>
         </div>
       </nav>
@@ -2739,7 +2740,19 @@
           <p class="gift-note">Some links on this page are affiliate links, which means I may earn a small commission if you shop through them, at no extra cost to you. Thank you for supporting Cora Pelton Design.</p>
         </div>
       </section>
-          </main>
+            <section class="view" id="view-nye-lookbook" aria-label="NYE Lookbook" hidden>
+        <div class="gift-wrap">
+          <div class="gift-head">
+            <p class="caps">NYE Lookbook</p>
+            <h1>New Year&rsquo;s Eve <em>looks.</em></h1>
+            <p>Outfits I&rsquo;m loving for the night. Tap a pick to shop it.</p>
+          </div>
+          <div class="gift-grid" data-gift-grid="nye">
+          </div>
+          <p class="gift-note">Some links on this page are affiliate links, which means I may earn a small commission if you shop through them, at no extra cost to you. Thank you for supporting Cora Pelton Design.</p>
+        </div>
+      </section>
+    </main>
 
     <footer>
       <div class="brand-footer">Cora Pelton Design</div>
@@ -2762,9 +2775,10 @@
         var inquiryView = document.getElementById("view-inquiry");
         var giftView = document.getElementById("view-gift-ideas");
         var favoritesView = document.getElementById("view-coras-favorites");
+        var nyeView = document.getElementById("view-nye-lookbook");
 
         function currentRoute() {
-          var h = window.location.hash.replace("#", ""); if (h === "get-in-touch" || h === "inquiry") return "inquiry"; if (h === "gift-ideas") return "gift-ideas"; if (h === "coras-favorites") return "coras-favorites"; return "home";
+          var h = window.location.hash.replace("#", ""); if (h === "get-in-touch" || h === "inquiry") return "inquiry"; if (h === "gift-ideas") return "gift-ideas"; if (h === "coras-favorites") return "coras-favorites"; if (h === "nye-lookbook") return "nye-lookbook"; return "home";
         }
 
         function render() {
@@ -2773,6 +2787,7 @@
           inquiryView.hidden = route !== "inquiry";
           giftView.hidden = route !== "gift-ideas";
           favoritesView.hidden = route !== "coras-favorites";
+          nyeView.hidden = route !== "nye-lookbook";
           var links = document.querySelectorAll("[data-nav]");
           for (var i = 0; i < links.length; i++) {
             if (links[i].classList.contains("nav-links") || links[i].tagName === "A") {
@@ -2783,7 +2798,7 @@
               }
             }
           }
-          document.title = route === "inquiry" ? "Get in Touch — Cora Pelton Design" : route === "gift-ideas" ? "Gift Ideas — Cora Pelton Design" : route === "coras-favorites" ? "Cora's Favorites — Cora Pelton Design" : "Cora Pelton Design";
+          document.title = route === "inquiry" ? "Get in Touch — Cora Pelton Design" : route === "gift-ideas" ? "Gift Ideas — Cora Pelton Design" : route === "coras-favorites" ? "Cora's Favorites — Cora Pelton Design" : route === "nye-lookbook" ? "NYE Lookbook — Cora Pelton Design" : "Cora Pelton Design";
           window.scrollTo(0, 0);
         }
 

@@ -295,7 +295,7 @@
       .gift-tabs select { padding: 10px 36px 10px 16px; border: 1px solid var(--olive); border-radius: 999px; color: var(--olive); background: #fff; font-size: 15px; font-family: inherit; }
       .gift-tabs a { padding: 8px 16px; border: 1px solid var(--olive); border-radius: 999px; color: var(--olive); text-decoration: none; font-size: 14px; }
       .gift-tabs a:hover { background: var(--olive); color: #fff; }
-      .gift-cat { scroll-margin-top: 130px; }
+      .gift-cat { scroll-margin-top:110px; scroll-margin-top: 130px; }
       .gift-sort {
         display: flex;
         align-items: center;
@@ -331,7 +331,7 @@
         border-color: var(--olive-deep);
         color: #ffffff;
       }
-      .gift-cat { margin: 54px 0 8px; text-align: center; }
+      .gift-cat { scroll-margin-top:110px; margin: 54px 0 8px; text-align: center; }
       .gift-cat h2 { font-size: 1.7rem; margin: 0 0 6px; }
       .gift-cat h2 em { font-style: italic; color: var(--olive-deep); }
 
@@ -347,7 +347,7 @@
 
 
       .section-search { display:flex; justify-content:center; margin:16px 0 4px; }
-      .search-toggle { font:inherit; font-size:1.3rem; line-height:1; width:40px; height:40px; border-radius:999px; border:1px solid #cfc8b6; background:#fff; color:#33302a; cursor:pointer; }
+      .search-toggle { font:inherit; font-size:1.15rem; line-height:1; width:28px; height:28px; border:none; background:transparent; color:#33302a; cursor:pointer; }
       .section-search input { font:inherit; font-size:.95rem; padding:9px 16px; border:1px solid #cfc8b6; border-radius:999px; background:#fff; color:#33302a; width:min(340px,85vw); text-align:center; }
       .filter-bar { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin:18px 0 6px; }
       .filter-bar button { font:inherit; font-size:.78rem; text-transform:uppercase; letter-spacing:.16em; color:#33302a; background:#fff; border:1px solid #cfc8b6; border-radius:999px; padding:8px 16px; cursor:pointer; }
@@ -524,18 +524,6 @@
             <input type="search" placeholder="Search color, style, brand…" aria-label="Search this page" hidden />
           </form>
 
-          <nav class="gift-tabs" aria-label="Gift guide sections">
-            <label for="gift-section-select">Jump to</label>
-            <select id="gift-section-select" aria-label="Switch gift guide section">
-              <option value="gift-her">For Her</option>
-              <option value="gift-host">For the Host</option>
-              <option value="gift-him">For Him</option>
-              <option value="gift-dog-lovers">For Dog Lovers</option>
-              <option value="gift-games">Games</option>
-              <option value="gift-dinnerware">Dinnerware</option>
-              <option value="gift-cook">For the Cook</option>
-            </select>
-          </nav>
           <div class="gift-sort" role="group" aria-label="Sort gift ideas by price">
             <span class="gift-sort-label" aria-hidden="true">Sort</span>
             <button type="button" data-gift-sort="featured" aria-pressed="true">Featured</button>

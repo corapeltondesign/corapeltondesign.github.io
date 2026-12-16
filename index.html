@@ -602,13 +602,6 @@
               <a class="gift-shop" href="https://mavely.app.link/TCenwK3AV8b" target="_blank" rel="noopener">Shop It</a>
             </div>
 
-            <div class="gift-card" id="cosmetic-bag">
-              <a href="https://mavely.app.link/XmKz74FAV8b" target="_blank" rel="noopener"><img src="https://cdn.modesens.com/media/279479827?w=800" alt="House of Murphy Cosmetic Bag" /></a>
-              <p class="gift-name">House of Murphy Embroidered Velvet Cosmetic Bag, Blue Moss Trees</p>
-              <p class="gift-price">$46 <s>$65</s> at Wolf &amp; Badger</p>
-              <a class="gift-shop" href="https://mavely.app.link/XmKz74FAV8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-
             <div class="gift-card">
               <a href="https://mavely.app.link/uMCvGEBvV8b" target="_blank" rel="noopener"><img src="https://www.fiercenature.co.uk/cdn/shop/files/FN_SkinTint_Warm_Mockup1_Nov2025.png?v=1764154051&width=1200" alt="Fierce Nature Skin Tint Warm Coverage" /></a>
               <p class="gift-name">Fierce Nature Skin Tint, Warm Coverage</p>
@@ -2721,6 +2714,14 @@
             <hr class="rule" />
           </div>
           <div class="gift-grid" data-gift-grid="fav-accessories">
+
+            <div class="gift-card" id="cosmetic-bag">
+              <a href="https://mavely.app.link/XmKz74FAV8b" target="_blank" rel="noopener"><img src="https://cdn.modesens.com/media/279479827?w=800" alt="House of Murphy Cosmetic Bag" /></a>
+              <p class="gift-name">House of Murphy Embroidered Velvet Cosmetic Bag, Blue Moss Trees</p>
+              <p class="gift-price">$46 <s>$65</s> at Wolf &amp; Badger</p>
+              <a class="gift-shop" href="https://mavely.app.link/XmKz74FAV8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+
             <div class="gift-card">
               <a href="https://mavely.app.link/rDVO9UcDV8b" target="_blank" rel="noopener"><img src="https://cdn.modesens.com/media/281797980?w=800" alt="Retro Chic Ostuni Red Bangle" /></a>
               <p class="gift-name">Retro Chic Ostuni Red Bangle</p>
@@ -3884,7 +3885,7 @@
           document.title = route === "inquiry" ? "Get in Touch — Cora Pelton Design" : route === "gift-ideas" ? "Gift Ideas — Cora Pelton Design" : route === "coras-favorites" ? "Cora's Favorites — Cora Pelton Design" : route === "nye-lookbook" ? "NYE Lookbook — Cora Pelton Design" : "Cora Pelton Design";
           window.scrollTo(0, 0);
           var parts=window.location.hash.replace("#","").split("/");
-          if(parts[1]){var el=document.getElementById(parts[1]); if(el){setTimeout(function(){el.scrollIntoView({behavior:"smooth",block:"center"}); el.style.outline="2px solid var(--olive)"; el.style.outlineOffset="8px";},300);}}
+          if(parts[1]){var el=document.getElementById(parts[1]); if(el){[300,1000,2000,3500].forEach(function(t){setTimeout(function(){el.scrollIntoView({behavior:"auto",block:"center"});},t);});}}
         }
 
         window.addEventListener("hashchange", render);

@@ -3663,7 +3663,7 @@
             for(var i=0;i<btns.length;i++) btns[i].setAttribute("aria-pressed",btns[i]===btn?"true":"false");
             sections.forEach(function(id){
               var el=document.getElementById(id); if(!el) return;
-              var show=(f==="all"||f===id);
+              var show=(f==="all"||f===id||(f==="favorites-shoes"&&(id==="favorites-lifestyle"||id==="favorites-running")));
               el.style.display=show?"":"none";
               var grid=el.nextElementSibling;
               if(grid&&grid.classList.contains("gift-grid")) grid.style.display=show?"":"none";
@@ -3672,7 +3672,8 @@
             if(f!=="all"){var t=document.getElementById(f); if(t) t.scrollIntoView({behavior:"smooth"});}
           });
         }
-        setupFilters('[data-filter-bar="favorites"]',["favorites-dresses","favorites-bottoms","favorites-accessories","favorites-shoes"]);
+        setupFilters('[data-filter-bar="favorites"]',["favorites-dresses","favorites-bottoms","favorites-accessories","favorites-shoes","favorites-lifestyle","favorites-running"]);
+        // shoes chip also shows lifestyle+running: handled by mapping below
         setupFilters('[data-filter-bar="nye"]',["nye-dresses","nye-tops","nye-bottoms","nye-accessories","nye-shoes"]);
         setupFilters('[data-filter-bar="gifts"]',Array.prototype.map.call(document.querySelectorAll("#view-gift-ideas .gift-cat[id]"),function(e){return e.id;}));
 

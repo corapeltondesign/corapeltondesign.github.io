@@ -19,8 +19,8 @@
         --surface: #ffffff;
         --ink: #33302a;
         --ink-soft: #6d675c;
-        --olive: #7c8636;
-        --olive-deep: #5d6626;
+        --olive: #33302a;
+        --olive-deep: #111111;
         --olive-logo: #a3ad4c;
         --line: #ddd6c6;
         --field-bg: #ffffff;
@@ -344,6 +344,10 @@
       .nye-section h2 { text-align:center; font-size:2rem; }
       .nye-section h2 em { font-style:italic; color:var(--olive-deep); }
       @media (max-width:700px){ .site-search input{width:140px} }
+
+      .filter-bar { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin:18px 0 6px; }
+      .filter-bar button { font:inherit; font-size:.78rem; text-transform:uppercase; letter-spacing:.16em; color:#33302a; background:#fff; border:1px solid #cfc8b6; border-radius:999px; padding:8px 16px; cursor:pointer; }
+      .filter-bar button[aria-pressed="true"] { background:#111; color:#fff; border-color:#111; }
       .gift-grid {
         display: grid;
         grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
@@ -531,7 +535,17 @@
             <button type="button" data-gift-sort="price-high" aria-pressed="false">Price: High to Low</button>
           </div>
 
-          <div class="gift-cat" id="gift-her">
+                    <nav class="filter-bar" data-filter-bar="gifts" aria-label="Filter gifts">
+            <button type="button" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" data-filter="gift-her" aria-pressed="false">For Her</button>
+            <button type="button" data-filter="gift-host" aria-pressed="false">For the Host</button>
+            <button type="button" data-filter="gift-him" aria-pressed="false">For Him</button>
+            <button type="button" data-filter="gift-dog-lovers" aria-pressed="false">For Dog Lovers</button>
+            <button type="button" data-filter="gift-games" aria-pressed="false">Games</button>
+            <button type="button" data-filter="gift-dinnerware" aria-pressed="false">Dinnerware</button>
+            <button type="button" data-filter="gift-cook" aria-pressed="false">For the Cook</button>
+          </nav>
+<div class="gift-cat" id="gift-her">
             <h2>For <em>Her</em></h2>
             <hr class="rule" />
           </div>
@@ -2548,6 +2562,13 @@
             <p>All in one place. Tap a pick to shop it.</p>
           </div>
 
+          <nav class="filter-bar" data-filter-bar="favorites" aria-label="Filter favorites">
+            <button type="button" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" data-filter="favorites-dresses" aria-pressed="false">Dresses</button>
+            <button type="button" data-filter="favorites-bottoms" aria-pressed="false">Bottoms</button>
+            <button type="button" data-filter="favorites-accessories" aria-pressed="false">Accessories</button>
+            <button type="button" data-filter="favorites-shoes" aria-pressed="false">Shoes</button>
+          </nav>
           <div class="gift-cat" id="favorites-dresses">
             <h2><em>Dresses</em></h2>
             <hr class="rule" />
@@ -2777,12 +2798,13 @@
             <h1>New Year&rsquo;s Eve <em>looks.</em></h1>
             <p>Outfits I&rsquo;m loving for the night. Tap a pick to shop it.</p>
           </div>
-          <nav class="nye-jump" aria-label="New Year's Eve categories">
-            <a href="#nye-lookbook" data-nye-jump="nye-dresses">Dresses</a>
-            <a href="#nye-lookbook" data-nye-jump="nye-tops">Tops</a>
-            <a href="#nye-lookbook" data-nye-jump="nye-bottoms">Bottoms</a>
-            <a href="#nye-lookbook" data-nye-jump="nye-accessories">Accessories</a>
-            <a href="#nye-lookbook" data-nye-jump="nye-shoes">Shoes</a>
+          <nav class="filter-bar" data-filter-bar="nye" aria-label="Filter New Year's Eve">
+            <button type="button" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" data-filter="nye-dresses" aria-pressed="false">Dresses</button>
+            <button type="button" data-filter="nye-tops" aria-pressed="false">Tops</button>
+            <button type="button" data-filter="nye-bottoms" aria-pressed="false">Bottoms</button>
+            <button type="button" data-filter="nye-accessories" aria-pressed="false">Accessories</button>
+            <button type="button" data-filter="nye-shoes" aria-pressed="false">Shoes</button>
           </nav>
           <div class="nye-section" id="nye-dresses">
             <h2>Dresses</h2>
@@ -3630,6 +3652,30 @@
 
         var jumpLinks=document.querySelectorAll("[data-nye-jump]");
         for(var jl=0;jl<jumpLinks.length;jl++){jumpLinks[jl].addEventListener("click",function(ev){ev.preventDefault();var t=document.getElementById(this.getAttribute("data-nye-jump"));if(t)t.scrollIntoView({behavior:"smooth"});});}
+
+        /* ---------- Category filters ---------- */
+        function setupFilters(barSel, sections){
+          var bar=document.querySelector(barSel); if(!bar) return;
+          bar.addEventListener("click",function(ev){
+            var btn=ev.target.closest("button[data-filter]"); if(!btn) return;
+            var f=btn.getAttribute("data-filter");
+            var btns=bar.querySelectorAll("button");
+            for(var i=0;i<btns.length;i++) btns[i].setAttribute("aria-pressed",btns[i]===btn?"true":"false");
+            sections.forEach(function(id){
+              var el=document.getElementById(id); if(!el) return;
+              var show=(f==="all"||f===id);
+              el.style.display=show?"":"none";
+              var grid=el.nextElementSibling;
+              if(grid&&grid.classList.contains("gift-grid")) grid.style.display=show?"":"none";
+              if(el.classList.contains("nye-section")) el.style.display=show?"":"none";
+            });
+            if(f!=="all"){var t=document.getElementById(f); if(t) t.scrollIntoView({behavior:"smooth"});}
+          });
+        }
+        setupFilters('[data-filter-bar="favorites"]',["favorites-dresses","favorites-bottoms","favorites-accessories","favorites-shoes"]);
+        setupFilters('[data-filter-bar="nye"]',["nye-dresses","nye-tops","nye-bottoms","nye-accessories","nye-shoes"]);
+        setupFilters('[data-filter-bar="gifts"]',Array.prototype.map.call(document.querySelectorAll("#view-gift-ideas .gift-cat[id]"),function(e){return e.id;}));
+
         /* ---------- Site search ---------- */
         var searchForm=document.getElementById("site-search");
         var searchInput=document.getElementById("site-search-input");

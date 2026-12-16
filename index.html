@@ -2983,7 +2983,7 @@
               <p class="gift-price">$86 at REVOLVE (was $164)</p>
               <a class="gift-shop" href="https://mavely.app.link/GCy5HF83T8b" target="_blank" rel="noopener">Shop It</a>
             </div>
-            <div class="gift-card">
+            <div class="gift-card" id="bowery-top">
               <a href="https://mavely.app.link/uLmzU8b4T8b" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/0630/4999/0366/files/63659_01.jpg?v=1762292466" alt="Tuckernuck Charcoal Sequin Bowery Top" /></a>
               <p class="gift-name">Tuckernuck Charcoal Sequin Bowery Top</p>
               <p class="gift-price">$64 at Tuckernuck (was $148)</p>
@@ -3092,7 +3092,7 @@
               <p class="gift-price">$99.99 at Mango</p>
               <a class="gift-shop" href="https://mavely.app.link/cJq7AAnOQ8b" target="_blank" rel="noopener">Shop It</a>
             </div>
-            <div class="gift-card">
+            <div class="gift-card" id="bleeker-skirt">
               <a href="https://mavely.app.link/pIoIHae4T8b" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/0630/4999/0366/files/63658_01.jpg?v=1762292184" alt="Tuckernuck Ombre Sequin Bleeker Maxi Skirt" /></a>
               <p class="gift-name">Tuckernuck Ombre Sequin Bleeker Maxi Skirt</p>
               <p class="gift-price">$59 at Tuckernuck (was $168)</p>
@@ -3448,7 +3448,7 @@
         var nyeView = document.getElementById("view-nye-lookbook");
 
         function currentRoute() {
-          var h = window.location.hash.replace("#", ""); if (h === "get-in-touch" || h === "inquiry") return "inquiry"; if (h === "gift-ideas") return "gift-ideas"; if (h === "coras-favorites") return "coras-favorites"; if (h === "nye-lookbook") return "nye-lookbook"; return "home";
+          var h = window.location.hash.replace("#", ""); if (h === "get-in-touch" || h === "inquiry") return "inquiry"; if (h === "gift-ideas") return "gift-ideas"; if (h === "coras-favorites") return "coras-favorites"; if (h.indexOf("nye-lookbook")===0) return "nye-lookbook"; return "home";
         }
 
         function render() {
@@ -3470,6 +3470,8 @@
           }
           document.title = route === "inquiry" ? "Get in Touch — Cora Pelton Design" : route === "gift-ideas" ? "Gift Ideas — Cora Pelton Design" : route === "coras-favorites" ? "Cora's Favorites — Cora Pelton Design" : route === "nye-lookbook" ? "NYE Lookbook — Cora Pelton Design" : "Cora Pelton Design";
           window.scrollTo(0, 0);
+          var parts=window.location.hash.replace("#","").split("/");
+          if(parts[1]){var el=document.getElementById(parts[1]); if(el){setTimeout(function(){el.scrollIntoView({behavior:"smooth",block:"center"}); el.style.outline="2px solid var(--olive)"; el.style.outlineOffset="8px";},300);}}
         }
 
         window.addEventListener("hashchange", render);

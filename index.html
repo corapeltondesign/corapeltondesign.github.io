@@ -2571,11 +2571,24 @@
 
           <nav class="filter-bar" data-filter-bar="favorites" aria-label="Filter favorites">
             <button type="button" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" data-filter="favorites-summer-resort" aria-pressed="false">Summer / Resort</button>
             <button type="button" data-filter="favorites-dresses" aria-pressed="false">Dresses</button>
             <button type="button" data-filter="favorites-bottoms" aria-pressed="false">Bottoms</button>
             <button type="button" data-filter="favorites-accessories" aria-pressed="false">Accessories</button>
             <button type="button" data-filter="favorites-shoes" aria-pressed="false">Shoes</button>
           </nav>
+          <div class="gift-cat" id="favorites-summer-resort">
+            <h2><em>Summer / Resort</em></h2>
+            <hr class="rule" />
+          </div>
+          <div class="gift-grid" data-gift-grid="fav-summer">
+            <div class="gift-card">
+              <a href="https://mavely.app.link/n34LnrJuV8b" target="_blank" rel="noopener"><img src="https://cdna.lystit.com/300/375/tr/photos/wolfandbadger/c4f8820a/1800x2400/natalie-alamein-GoldPink-Rosewood-And-Summer-Fig-Mismatch-Slide.jpeg" alt="Natalie Alamein Rosewood and Summer Fig Mismatch Slide" /></a>
+              <p class="gift-name">Natalie Alamein Rosewood and Summer Fig Mismatch Slide</p>
+              <p class="gift-price">$256 at Wolf &amp; Badger</p>
+              <a class="gift-shop" href="https://mavely.app.link/n34LnrJuV8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+          </div>
           <div class="gift-cat" id="favorites-dresses">
             <h2><em>Dresses</em></h2>
             <hr class="rule" />
@@ -2611,6 +2624,31 @@
             <hr class="rule" />
           </div>
           <div class="gift-grid" data-gift-grid="fav-accessories">
+            <div class="gift-card">
+              <a href="https://mavely.app.link/81ZOVYouV8b" target="_blank" rel="noopener"><img src="https://cdna.lystit.com/1040/1300/n/photos/wolfandbadger/ea461c9c/1024x1536/carloslines-designer-Brown-Opulent-Shawl-Collar-Faux-Fur-Long-Coat.jpeg" alt="Carloslines Opulent Shawl Collar Faux Fur Long Coat, Sable Brown" /></a>
+              <p class="gift-name">Carloslines Opulent Shawl Collar Faux Fur Long Coat, Sable Brown</p>
+              <p class="gift-price">$595 at Wolf &amp; Badger</p>
+              <a class="gift-shop" href="https://mavely.app.link/81ZOVYouV8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/ZSDVJOtuV8b" target="_blank" rel="noopener"><img src="https://cdna.lystit.com/300/375/tr/photos/wolfandbadger/9ac3f5d2/1800x2400/maku-uk-Red-Gan-Reversible-Hat-Rust-Sheepskin.jpeg" alt="MAKU UK Gan Reversible Hat, Rust Sheepskin" /></a>
+              <p class="gift-name">MAKU UK Gan Reversible Hat, Rust Sheepskin</p>
+              <p class="gift-price">$144 at Wolf &amp; Badger</p>
+              <a class="gift-shop" href="https://mavely.app.link/ZSDVJOtuV8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/vqqnmnzuV8b" target="_blank" rel="noopener"><img src="https://cdna.lystit.com/300/375/tr/photos/wolfandbadger/c2c1eb1e/1800x2400/maku-uk-Orange-Gloves-Rust-Suede.jpeg" alt="MAKU UK Gloves, Rust Suede" /></a>
+              <p class="gift-name">MAKU UK Gloves, Rust Suede</p>
+              <p class="gift-price">$87 at Wolf &amp; Badger</p>
+              <a class="gift-shop" href="https://mavely.app.link/vqqnmnzuV8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/oPLLttFuV8b" target="_blank" rel="noopener"><img src="https://cdna.lystit.com/1040/1300/n/photos/wolfandbadger/8eb509e0/1500x1500/saras-fine-jewellery-Silver-Elara-Ring.jpeg" alt="Saras Fine Jewellery Elara Ring" /></a>
+              <p class="gift-name">Saras Fine Jewellery Elara Ring</p>
+              <p class="gift-price">$193 at Wolf &amp; Badger</p>
+              <a class="gift-shop" href="https://mavely.app.link/oPLLttFuV8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+
             <div class="gift-card">
               <a href="https://mavely.app.link/P4pivjy5T8b" target="_blank" rel="noopener"><img src="https://scdn.speedsize.com/cff536aa-2ab9-4617-8a7d-9e6a76937e3f/tnuck.com/cdn/shop/files/1732984_02.jpg?v=1789402441&width=1600" alt="Black Suede Veronica Beard Swing Bag" /></a>
               <p class="gift-name">Black Suede Veronica Beard Swing Bag</p>
@@ -3699,7 +3737,7 @@
             if(f!=="all"){var t=document.getElementById(f); if(t) t.scrollIntoView({behavior:"smooth"});}
           });
         }
-        setupFilters('[data-filter-bar="favorites"]',["favorites-dresses","favorites-bottoms","favorites-accessories","favorites-shoes","favorites-lifestyle","favorites-running-shoes"]);
+        setupFilters('[data-filter-bar="favorites"]',["favorites-summer-resort","favorites-dresses","favorites-bottoms","favorites-accessories","favorites-shoes","favorites-lifestyle","favorites-running-shoes"]);
         // shoes chip also shows lifestyle+running: handled by mapping below
         setupFilters('[data-filter-bar="nye"]',["nye-dresses","nye-tops","nye-bottoms","nye-accessories","nye-shoes"]);
         setupFilters('[data-filter-bar="gifts"]',Array.prototype.map.call(document.querySelectorAll("#view-gift-ideas .gift-cat[id]"),function(e){return e.id;}));

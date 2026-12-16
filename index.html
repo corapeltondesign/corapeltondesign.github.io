@@ -345,6 +345,9 @@
       .nye-section h2 em { font-style:italic; color:var(--olive-deep); }
       @media (max-width:700px){ .site-search input{width:140px} }
 
+
+      .section-search { display:flex; justify-content:center; margin:16px 0 4px; }
+      .section-search input { font:inherit; font-size:.95rem; padding:9px 16px; border:1px solid #cfc8b6; border-radius:999px; background:#fff; color:#33302a; width:min(340px,85vw); text-align:center; }
       .filter-bar { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin:18px 0 6px; }
       .filter-bar button { font:inherit; font-size:.78rem; text-transform:uppercase; letter-spacing:.16em; color:#33302a; background:#fff; border:1px solid #cfc8b6; border-radius:999px; padding:8px 16px; cursor:pointer; }
       .filter-bar button[aria-pressed="true"] { background:#111; color:#fff; border-color:#111; }
@@ -515,6 +518,9 @@
             <h1>For everyone on <em>your list.</em></h1>
             <p>Pretty things I actually love, for the people you love. Tap a pick to shop it.</p>
           </div>
+          <form class="section-search" role="search">
+            <input type="search" placeholder="Search this page…" aria-label="Search this page" />
+          </form>
 
           <nav class="gift-tabs" aria-label="Gift guide sections">
             <label for="gift-section-select">Jump to</label>
@@ -2561,6 +2567,9 @@
             <h1>What I&rsquo;m <em>loving lately.</em></h1>
             <p>All in one place. Tap a pick to shop it.</p>
           </div>
+          <form class="section-search" role="search">
+            <input type="search" placeholder="Search this page…" aria-label="Search this page" />
+          </form>
 
           <nav class="filter-bar" data-filter-bar="favorites" aria-label="Filter favorites">
             <button type="button" data-filter="all" aria-pressed="true">All</button>
@@ -2798,6 +2807,9 @@
             <h1>New Year&rsquo;s Eve <em>looks.</em></h1>
             <p>Outfits I&rsquo;m loving for the night. Tap a pick to shop it.</p>
           </div>
+          <form class="section-search" role="search">
+            <input type="search" placeholder="Search this page…" aria-label="Search this page" />
+          </form>
           <nav class="filter-bar" data-filter-bar="nye" aria-label="Filter New Year's Eve">
             <button type="button" data-filter="all" aria-pressed="true">All</button>
             <button type="button" data-filter="nye-dresses" aria-pressed="false">Dresses</button>
@@ -3652,6 +3664,20 @@
 
         var jumpLinks=document.querySelectorAll("[data-nye-jump]");
         for(var jl=0;jl<jumpLinks.length;jl++){jumpLinks[jl].addEventListener("click",function(ev){ev.preventDefault();var t=document.getElementById(this.getAttribute("data-nye-jump"));if(t)t.scrollIntoView({behavior:"smooth"});});}
+
+
+        /* ---------- Section search ---------- */
+        document.querySelectorAll(".section-search").forEach(function(form){
+          var input=form.querySelector("input");
+          form.addEventListener("submit",function(e){e.preventDefault();});
+          input.addEventListener("input",function(){
+            var q=input.value.trim().toLowerCase();
+            var view=form.closest(".view");
+            view.querySelectorAll(".gift-card").forEach(function(card){
+              card.style.display=(!q||card.textContent.toLowerCase().indexOf(q)>-1)?"":"none";
+            });
+          });
+        });
 
         /* ---------- Category filters ---------- */
         function setupFilters(barSel, sections){

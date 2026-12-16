@@ -334,6 +334,16 @@
       .gift-cat { margin: 54px 0 8px; text-align: center; }
       .gift-cat h2 { font-size: 1.7rem; margin: 0 0 6px; }
       .gift-cat h2 em { font-style: italic; color: var(--olive-deep); }
+
+      .site-search { display:flex; align-items:center; gap:8px; }
+      .site-search input { font:inherit; font-size:.95rem; padding:8px 14px; border:1px solid var(--field-line); border-radius:999px; background:#fff; color:var(--ink); width:190px; }
+      .site-search button { font:inherit; font-size:.8rem; text-transform:uppercase; letter-spacing:.14em; padding:8px 14px; border:1px solid var(--olive); border-radius:999px; background:var(--olive); color:#fff; cursor:pointer; }
+      .nye-jump { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin:18px 0 6px; }
+      .nye-jump a { text-decoration:none; text-transform:uppercase; letter-spacing:.16em; font-size:.78rem; color:var(--olive-deep); border:1px solid var(--line); border-radius:999px; padding:8px 16px; }
+      .nye-section { margin-top:54px; scroll-margin-top:110px; }
+      .nye-section h2 { text-align:center; font-size:2rem; }
+      .nye-section h2 em { font-style:italic; color:var(--olive-deep); }
+      @media (max-width:700px){ .site-search input{width:140px} }
       .gift-grid {
         display: grid;
         grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
@@ -388,6 +398,10 @@
           <a href="#coras-favorites" data-nav="coras-favorites">What I&rsquo;m Loving at the Moment</a>
           <a href="#get-in-touch" data-nav="inquiry">Get in Touch</a>
         </div>
+        <form class="site-search" id="site-search" role="search">
+          <input type="search" id="site-search-input" placeholder="Search finds…" aria-label="Search finds" />
+          <button type="submit">Search</button>
+        </form>
       </nav>
     </header>
 
@@ -2719,18 +2733,21 @@
             <h1>New Year&rsquo;s Eve <em>looks.</em></h1>
             <p>Outfits I&rsquo;m loving for the night. Tap a pick to shop it.</p>
           </div>
-          <div class="gift-grid" data-gift-grid="nye">
+          <nav class="nye-jump" aria-label="New Year's Eve categories">
+            <a href="#nye-lookbook" data-nye-jump="nye-dresses">Dresses</a>
+            <a href="#nye-lookbook" data-nye-jump="nye-tops">Tops</a>
+            <a href="#nye-lookbook" data-nye-jump="nye-bottoms">Bottoms</a>
+            <a href="#nye-lookbook" data-nye-jump="nye-accessories">Accessories</a>
+            <a href="#nye-lookbook" data-nye-jump="nye-shoes">Shoes</a>
+          </nav>
+          <div class="nye-section" id="nye-dresses">
+            <h2>Dresses</h2>
+            <div class="gift-grid" data-gift-grid="nye-dresses">
             <div class="gift-card">
               <a href="https://mavely.app.link/tr1vB5RHQ8b" target="_blank" rel="noopener"><img src="https://www.jcrew.com/s7-img-facade/CZ470_WZ9275" alt="Billie Dress in Tweed with Faux-Fur Trim" /></a>
               <p class="gift-name">Billie Dress in Tweed with Faux-Fur Trim</p>
               <p class="gift-price">$129.50 at J.Crew</p>
               <a class="gift-shop" href="https://mavely.app.link/tr1vB5RHQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/aa9nZ2RYT8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/47041352-78-052?wid=2048" alt="Mango Embroidered Beaded Handbag in Burgundy" /></a>
-              <p class="gift-name">Mango Embroidered Beaded Handbag in Burgundy</p>
-              <p class="gift-price">$89.99 at Mango</p>
-              <a class="gift-shop" href="https://mavely.app.link/aa9nZ2RYT8b" target="_blank" rel="noopener">Shop It</a>
             </div>
             <div class="gift-card">
               <a href="https://mavely.app.link/CSAKyC3YT8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/37081481-78-002?wid=2048" alt="Mango Dress with Asymmetrical Neck and Metallic Detail in Burgundy" /></a>
@@ -2739,22 +2756,10 @@
               <a class="gift-shop" href="https://mavely.app.link/CSAKyC3YT8b" target="_blank" rel="noopener">Shop It</a>
             </div>
             <div class="gift-card">
-              <a href="https://mavely.app.link/kSEeNZdRQ8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/37047914-99-900?wid=600" alt="Mango Satin Bow Heeled Shoe" /></a>
-              <p class="gift-name">Mango Satin Bow Heeled Shoe</p>
-              <p class="gift-price">$69.99 at Mango</p>
-              <a class="gift-shop" href="https://mavely.app.link/kSEeNZdRQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
               <a href="https://mavely.app.link/w91w4e0ST8b" target="_blank" rel="noopener"><img src="https://images.bloomingdalesassets.com/is/image/BLM/products/5/optimized/16709455_fpx.tif" alt="AQUA Sequinned Tweed Feather Trim Dress in Black" /></a>
               <p class="gift-name">AQUA Sequinned Tweed Feather Trim Dress in Black</p>
               <p class="gift-price">$111 at Bloomingdale's (was $148)</p>
               <a class="gift-shop" href="https://mavely.app.link/w91w4e0ST8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/mg0M6smOQ8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/37097793-40-016?wid=600" alt="Mango Dangling Floral Earrings" /></a>
-              <p class="gift-name">Mango Dangling Floral Earrings</p>
-              <p class="gift-price">$45.99 at Mango</p>
-              <a class="gift-shop" href="https://mavely.app.link/mg0M6smOQ8b" target="_blank" rel="noopener">Shop It</a>
             </div>
             <div class="gift-card">
               <a href="https://www.sezane.com/us-en/product/lolita-dress/black" target="_blank" rel="noopener"><img src="https://media.sezane.com/image/upload/c_scale,w_800,dpr_2.0/pdmz7lyiwxaulcwerlyw.jpg" alt="Sézane Lolita Dress in Black" /></a>
@@ -2763,35 +2768,10 @@
               <a class="gift-shop" href="https://www.sezane.com/us-en/product/lolita-dress/black" target="_blank" rel="noopener">Shop It</a>
             </div>
             <div class="gift-card">
-              <a href="https://mavely.app.link/dtOMsmbRQ8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/37017926-99-016?wid=600" alt="Mango Embellished Heeled Shoes" /></a>
-              <p class="gift-name">Mango Embellished Heeled Shoes</p>
-              <p class="gift-price">$79.99 at Mango</p>
-              <p class="gift-note">these look expensive!</p>
-              <a class="gift-shop" href="https://mavely.app.link/dtOMsmbRQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
               <a href="https://www2.hm.com/en_us/productpage.1372553001.html" target="_blank" rel="noopener"><img src="https://image.hm.com/assets/hm/0c/4b/0c4b0588d5d32e78cda9c5b3ce9c4794ac6ec6b9.jpg?imwidth=720" alt="Bow-Detail One-Shoulder Dress" /></a>
               <p class="gift-name">Bow-Detail One-Shoulder Dress</p>
               <p class="gift-price">$31.99 at H&amp;M</p>
               <a class="gift-shop" href="https://www2.hm.com/en_us/productpage.1372553001.html" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/wZeBiO6QT8b" target="_blank" rel="noopener"><img src="https://www.jcrew.com/s7-img-facade/DA054_GR0569" alt="J.Crew Embellished Tulle Short-Sleeve Top in Sagewood" /></a>
-              <p class="gift-name">J.Crew Embellished Tulle Short-Sleeve Top in Sagewood</p>
-              <p class="gift-price">$139.50 at J.Crew</p>
-              <a class="gift-shop" href="https://mavely.app.link/wZeBiO6QT8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/VxihrQiOQ8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/37039125-78-002?wid=600" alt="Mango Halter Top with Fringe and Sequins" /></a>
-              <p class="gift-name">Mango Halter Top with Fringe and Sequins</p>
-              <p class="gift-price">$69.99 at Mango</p>
-              <a class="gift-shop" href="https://mavely.app.link/VxihrQiOQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/rtIdzXSHT8b" target="_blank" rel="noopener"><img src="https://slimages.macysassets.com/is/image/MCY/products/9/optimized/38593269_fpx.tif" alt="Sam Edelman Bianka Slingback Pumps in Amber Gold" /></a>
-              <p class="gift-name">Sam Edelman Bianka Slingback Pumps in Amber Gold</p>
-              <p class="gift-price">$90 at Macy's</p>
-              <a class="gift-shop" href="https://mavely.app.link/rtIdzXSHT8b" target="_blank" rel="noopener">Shop It</a>
             </div>
             <div class="gift-card">
               <a href="https://mavely.app.link/MmTY69THQ8b" target="_blank" rel="noopener"><img src="https://www.jcrew.com/s7-img-facade/CZ475_BK0001" alt="Pearl-Embellished Column Slip Dress" /></a>
@@ -2800,28 +2780,10 @@
               <a class="gift-shop" href="https://mavely.app.link/MmTY69THQ8b" target="_blank" rel="noopener">Shop It</a>
             </div>
             <div class="gift-card">
-              <a href="https://mavely.app.link/zqiYLklOQ8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/37037928-99-900?wid=600" alt="Mango Velvet Heel Sandals" /></a>
-              <p class="gift-name">Mango Velvet Heel Sandals</p>
-              <p class="gift-price">$99.99 at Mango</p>
-              <a class="gift-shop" href="https://mavely.app.link/zqiYLklOQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
               <a href="https://mavely.app.link/lYzZdCkRT8b" target="_blank" rel="noopener"><img src="https://images.bloomingdalesassets.com/is/image/BLM/products/9/optimized/13987479_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=428" alt="AQUA Tweed Jacket Dress in Ivory" /></a>
               <p class="gift-name">AQUA Tweed Jacket Dress in Ivory</p>
               <p class="gift-price">$88.50 at Bloomingdale's</p>
               <a class="gift-shop" href="https://mavely.app.link/lYzZdCkRT8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/97l3TakOQ8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/37039121-05-002?wid=600" alt="Mango Lace Blouse with Frog Fastenings" /></a>
-              <p class="gift-name">Mango Lace Blouse with Frog Fastenings</p>
-              <p class="gift-price">$89.99 at Mango</p>
-              <a class="gift-shop" href="https://mavely.app.link/97l3TakOQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/vpGijlfQT8b" target="_blank" rel="noopener"><img src="https://scdn.speedsize.com/cff536aa-2ab9-4617-8a7d-9e6a76937e3f/tnuck.com/cdn/shop/files/ZNrfzJKPFHFksOx4nSdZt50TKitmr3dn-1.jpg?v=1763559396&width=1200" alt="Tuckernuck Crystal Bow Shoe Clips Set" /></a>
-              <p class="gift-name">Tuckernuck Crystal Bow Shoe Clips Set</p>
-              <p class="gift-price">$38 at Tuckernuck</p>
-              <a class="gift-shop" href="https://mavely.app.link/vpGijlfQT8b" target="_blank" rel="noopener">Shop It</a>
             </div>
             <div class="gift-card">
               <a href="https://mavely.app.link/yMsFyeTHQ8b" target="_blank" rel="noopener"><img src="https://www.jcrew.com/s7-img-facade/CZ467_SX1096" alt="Tinsel Mini Sweater-Dress in Plaid" /></a>
@@ -2830,54 +2792,10 @@
               <a class="gift-shop" href="https://mavely.app.link/yMsFyeTHQ8b" target="_blank" rel="noopener">Shop It</a>
             </div>
             <div class="gift-card">
-              <a href="https://mavely.app.link/FdGPTfLSQ8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/37077805-58-900?wid=600" alt="Mango Velvet Handbag with Metallic Detail" /></a>
-              <p class="gift-name">Mango Velvet Handbag with Metallic Detail</p>
-              <p class="gift-price">$69.99 at Mango</p>
-              <a class="gift-shop" href="https://mavely.app.link/FdGPTfLSQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/VBBLlLhRR8b" target="_blank" rel="noopener">
-                <img src="https://media.stories.com/assets/005/ab/2b/ab2ba150e43cb2686f8dd1469b614ee4d9d7bcb0_xxl-1.jpg?imwidth=600" alt="&amp; Other Stories Sculptural Stud Necklace, Silver" loading="lazy" />
-              </a>
-              <p class="gift-name">&amp; Other Stories Sculptural Stud Necklace, Silver</p>
-              <p class="gift-price">$59 at &amp; Other Stories</p>
-              <a class="gift-shop" href="https://mavely.app.link/VBBLlLhRR8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/wbqmoVHSQ8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/37097795-32-016?wid=600" alt="Mango High Heel Shoe with Rhinestone Detail" /></a>
-              <p class="gift-name">Mango High Heel Shoe with Rhinestone Detail</p>
-              <p class="gift-price">$89.99 at Mango</p>
-              <a class="gift-shop" href="https://mavely.app.link/wbqmoVHSQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
               <a href="https://mavely.app.link/fV8VW4lIQ8b" target="_blank" rel="noopener"><img src="https://www.jcrew.com/s7-img-facade/CZ473_BK0001" alt="Mini Halter-Neck Tie Dress" /></a>
               <p class="gift-name">Mini Halter-Neck Tie Dress</p>
               <p class="gift-price">$198 at J.Crew</p>
               <a class="gift-shop" href="https://mavely.app.link/fV8VW4lIQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/jydzWxOSQ8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/37097921-30-900?wid=600" alt="Mango Faux Fur Collar with Tie Detail" /></a>
-              <p class="gift-name">Mango Faux Fur Collar with Tie Detail</p>
-              <p class="gift-price">$45.99 at Mango</p>
-              <a class="gift-shop" href="https://mavely.app.link/jydzWxOSQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/xQlMd5DSQ8b" target="_blank" rel="noopener"><img src="https://assets.loft.com/image/upload/w_600/LO/711892_9998" alt="LOFT Floral Brocade Slingback Kitten Heels" /></a>
-              <p class="gift-name">LOFT Floral Brocade Slingback Kitten Heels</p>
-              <p class="gift-price">$42.51 at LOFT</p>
-              <a class="gift-shop" href="https://mavely.app.link/xQlMd5DSQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/cpvTfqXST8b" target="_blank" rel="noopener"><img src="https://is8.revolveassets.com/images/p4/n/uv/FORL-WZ12_V1.jpg" alt="For Love & Lemons Starfall Beaded Mule in Blue" /></a>
-              <p class="gift-name">For Love & Lemons Starfall Beaded Mule in Blue</p>
-              <p class="gift-price">$259 at REVOLVE</p>
-              <a class="gift-shop" href="https://mavely.app.link/cpvTfqXST8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/cJq7AAnOQ8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/37039129-43-002?wid=600" alt="Mango Paisley Velvet Trousers" /></a>
-              <p class="gift-name">Mango Paisley Velvet Trousers</p>
-              <p class="gift-price">$99.99 at Mango</p>
-              <a class="gift-shop" href="https://mavely.app.link/cJq7AAnOQ8b" target="_blank" rel="noopener">Shop It</a>
             </div>
             <div class="gift-card">
               <a href="https://mavely.app.link/VJsjrv4YT8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/37039132-69-002?wid=2048" alt="Mango Draped Dress with Asymmetric Sleeve in Dark Navy" /></a>
@@ -2886,186 +2804,16 @@
               <a class="gift-shop" href="https://mavely.app.link/VJsjrv4YT8b" target="_blank" rel="noopener">Shop It</a>
             </div>
             <div class="gift-card">
-              <a href="https://mavely.app.link/CBEkj9mZT8b" target="_blank" rel="noopener"><img src="https://n.nordstrommedia.com/it/11bf2dce-3ae1-4451-a012-f7dfd4165c9f.jpeg?w=780&h=1170&crop=pad&trim=color" alt="Dolce Vita Evelisep Gold Sequin Bag" /></a>
-              <p class="gift-name">Dolce Vita Evelisep Gold Sequin Bag</p>
-              <p class="gift-price">$98 at Nordstrom</p>
-              <a class="gift-shop" href="https://mavely.app.link/CBEkj9mZT8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/rMvtDjiZT8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/37081392-32-002?wid=2048" alt="Mango Straight-Leg Trousers with Sequins in Chocolate" /></a>
-              <p class="gift-name">Mango Straight-Leg Trousers with Sequins in Chocolate</p>
-              <p class="gift-price">$35.99 at Mango (was $69.99)</p>
-              <a class="gift-shop" href="https://mavely.app.link/rMvtDjiZT8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/hUDanAjZT8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/47051376-99-052?wid=2048" alt="Mango Beaded Floral Crossbody Bag in Black" /></a>
-              <p class="gift-name">Mango Beaded Floral Crossbody Bag in Black</p>
-              <p class="gift-price">$59.99 at Mango (was $79.99)</p>
-              <a class="gift-shop" href="https://mavely.app.link/hUDanAjZT8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/kDNi7hb0T8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/47061387-OR-900?wid=2048" alt="Mango Faceted Crystal Ring in Gold" /></a>
-              <p class="gift-name">Mango Faceted Crystal Ring in Gold</p>
-              <p class="gift-price">$29.99 at Mango</p>
-              <a class="gift-shop" href="https://mavely.app.link/kDNi7hb0T8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/SohyYxk0T8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/37009142-05-002?wid=2048" alt="Mango Short-Sleeved Sequin Sweater in Ecru" /></a>
-              <p class="gift-name">Mango Short-Sleeved Sequin Sweater in Ecru</p>
-              <p class="gift-price">$69.99 at Mango</p>
-              <a class="gift-shop" href="https://mavely.app.link/SohyYxk0T8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/ktaiemr0T8b" target="_blank" rel="noopener"><img src="https://images.bloomingdalesassets.com/is/image/BLM/products/9/optimized/16554709_fpx.tif" alt="AQUA Sequin and Feather Trim Long Sleeve Top in Black" /></a>
-              <p class="gift-name">AQUA Sequin &amp; Feather Trim Long Sleeve Top in Black</p>
-              <p class="gift-price">$88.50 at Bloomingdale's (was $118)</p>
-              <a class="gift-shop" href="https://mavely.app.link/ktaiemr0T8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/UH7jjQnIQ8b" target="_blank" rel="noopener"><img src="https://www.jcrew.com/s7-img-facade/DA037_BK0001" alt="Embellished Tulle Tank Top" /></a>
-              <p class="gift-name">Embellished Tulle Tank Top</p>
-              <p class="gift-price">$114.50 at J.Crew</p>
-              <a class="gift-shop" href="https://mavely.app.link/UH7jjQnIQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/s75vIo9QT8b" target="_blank" rel="noopener"><img src="https://www.jcrew.com/s7-img-facade/BN191_BK0001" alt="J.Crew Swiss-Dot Tights in Black" /></a>
-              <p class="gift-name">J.Crew Swiss-Dot Tights in Black</p>
-              <p class="gift-price">$24.50 at J.Crew</p>
-              <a class="gift-shop" href="https://mavely.app.link/s75vIo9QT8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/u2ZPi0WJQ8b" target="_blank" rel="noopener"><img src="https://n.nordstrommedia.com/it/aa5d55b8-3d9b-442d-a5f7-e40697707bbd.jpeg?w=600&amp;h=900&amp;crop=pad" alt="Mango Gems Sequin Lace Midi Skirt" /></a>
-              <p class="gift-name">Mango Gems Sequin Lace Midi Skirt</p>
-              <p class="gift-price">$129.99 at Nordstrom</p>
-              <a class="gift-shop" href="https://mavely.app.link/u2ZPi0WJQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://www2.hm.com/en_us/productpage.1320681001.html" target="_blank" rel="noopener"><img src="https://image.hm.com/assets/hm/d1/c3/d1c346201a889e5a90b9fd4ba54409e774615322.jpg?imwidth=2160" alt="Velvet Halterneck Top, Dark Brown" /></a>
-              <p class="gift-name">Velvet Halterneck Top, Dark Brown</p>
-              <p class="gift-price">$34.99 at H&amp;M</p>
-              <a class="gift-shop" href="https://www2.hm.com/en_us/productpage.1320681001.html" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/ryzPHrlyT8b" target="_blank" rel="noopener"><img src="https://is8.revolveassets.com/images/p4/n/uv/SCHU-WZ1820_V1.jpg" alt="Schutz Paola Mid Pump in Pale Khaki" /></a>
-              <p class="gift-name">Schutz Paola Mid Pump in Pale Khaki</p>
-              <p class="gift-price">$149 at REVOLVE</p>
-              <a class="gift-shop" href="https://mavely.app.link/ryzPHrlyT8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/j016tIoOQ8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/37089115-99-002?wid=600" alt="Mango Sequin Lace Flare Trousers" /></a>
-              <p class="gift-name">Mango Sequin Lace Flare Trousers</p>
-              <p class="gift-price">$149.99 at Mango</p>
-              <a class="gift-shop" href="https://mavely.app.link/j016tIoOQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/LeQRuNvST8b" target="_blank" rel="noopener"><img src="https://is8.revolveassets.com/images/p4/n/uv/ETTI-WL1314_V1.jpg" alt="Ettika Square Hoops in Silver" /></a>
-              <p class="gift-name">Ettika Square Hoops in Silver</p>
-              <p class="gift-price">$35 at REVOLVE</p>
-              <a class="gift-shop" href="https://mavely.app.link/LeQRuNvST8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
               <a href="https://mavely.app.link/eEiND8fRQ8b" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1758709_01.jpg?v=1790259679&width=576" alt="Tuckernuck Brown Multi Coco Tweed Bow Dress" /></a>
               <p class="gift-name">Tuckernuck Brown Multi Coco Tweed Bow Dress</p>
               <p class="gift-price">$168 at Tuckernuck</p>
               <a class="gift-shop" href="https://mavely.app.link/eEiND8fRQ8b" target="_blank" rel="noopener">Shop It</a>
             </div>
             <div class="gift-card">
-              <a href="https://mavely.app.link/SqbXl3QSQ8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/47061473-OR-900?wid=600" alt="Mango Combined Long Earrings" /></a>
-              <p class="gift-name">Mango Combined Long Earrings</p>
-              <p class="gift-price">$35.99 at Mango</p>
-              <a class="gift-shop" href="https://mavely.app.link/SqbXl3QSQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/jPwX43nyT8b" target="_blank" rel="noopener"><img src="https://is8.revolveassets.com/images/p4/n/uv/SCHU-WZ1870_V1.jpg" alt="Schutz Paola Mid Pump in Natural" /></a>
-              <p class="gift-name">Schutz Paola Mid Pump in Natural</p>
-              <p class="gift-price">$178 at REVOLVE</p>
-              <a class="gift-shop" href="https://mavely.app.link/jPwX43nyT8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/J5UsGkhRT8b" target="_blank" rel="noopener"><img src="https://www.jcrew.com/s7-img-facade/CZ938_BK0001" alt="J.Crew Pleated Side-Sash Mini Skirt in Black Taffeta" /></a>
-              <p class="gift-name">J.Crew Pleated Side-Sash Mini Skirt in Black Taffeta</p>
-              <p class="gift-price">$188 at J.Crew</p>
-              <a class="gift-shop" href="https://mavely.app.link/J5UsGkhRT8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://www2.hm.com/en_us/productpage.1368708001.html" target="_blank" rel="noopener"><img src="https://image.hm.com/assets/hm/a5/9a/a59a6318d833c57fe9f8b98a68c772e673c4d069.jpg?imwidth=1260" alt="Jacquard-Velvet Bandeau Top, Dark Beige Paisley" /></a>
-              <p class="gift-name">Jacquard-Velvet Bandeau Top, Dark Beige Paisley</p>
-              <p class="gift-price">$35.99 at H&amp;M</p>
-              <a class="gift-shop" href="https://www2.hm.com/en_us/productpage.1368708001.html" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/5hZ0a7wIQ8b" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/0680/4619/2892/files/26wwin_r1026_grn_m01.jpg?v=1788548099&amp;width=576" alt="Canonbury Velvet Pants, Midnight Emerald" /></a>
-              <p class="gift-name">Canonbury Velvet Pants, Midnight Emerald</p>
-              <p class="gift-price">$199 at Boden</p>
-              <a class="gift-shop" href="https://mavely.app.link/5hZ0a7wIQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
               <a href="https://www2.hm.com/en_us/productpage.1370420002.html" target="_blank" rel="noopener"><img src="https://image.hm.com/assets/hm/e3/68/e36831b86c3368a695db0f5e0e4ac06b29a5e6be.jpg?imwidth=720" alt="Sequin-Fringed Mini Dress" /></a>
               <p class="gift-name">Sequin-Fringed Mini Dress</p>
               <p class="gift-price">$37.99 at H&amp;M</p>
               <a class="gift-shop" href="https://www2.hm.com/en_us/productpage.1370420002.html" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/BJygj2oRR8b" target="_blank" rel="noopener">
-                <img src="https://media.stories.com/assets/005/b7/73/b77398d4af1c0ddf709366d560a3aa8a978442d2_xxl-1.jpg?imwidth=600" alt="&amp; Other Stories Embroidered Mohair-Blend Cardigan, Green" loading="lazy" />
-              </a>
-              <p class="gift-name">&amp; Other Stories Embroidered Mohair-Blend Cardigan, Green</p>
-              <p class="gift-price">$199 at &amp; Other Stories</p>
-              <a class="gift-shop" href="https://mavely.app.link/BJygj2oRR8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/xjHbfBzRQ8b" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1754530_03.jpg?v=1790605590&width=576" alt="Tuckernuck Sapphire and Crystal Collar Necklace" /></a>
-              <p class="gift-name">Tuckernuck Sapphire and Crystal Collar Necklace</p>
-              <p class="gift-price">$238 at Tuckernuck</p>
-              <a class="gift-shop" href="https://mavely.app.link/xjHbfBzRQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/7917vv6JQ8b" target="_blank" rel="noopener"><img src="https://n.nordstrommedia.com/it/2dd93bc0-5a18-401b-b84b-715f118d6974.jpeg?w=600&amp;h=900&amp;crop=pad" alt="All in Favor Velvet Faux Pearl Top" /></a>
-              <p class="gift-name">All in Favor Velvet Faux Pearl Top</p>
-              <p class="gift-price">$44.25 at Nordstrom</p>
-              <a class="gift-shop" href="https://mavely.app.link/7917vv6JQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/VSIVglGRQ8b" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1730587_03.jpg?v=1790950198&width=576" alt="Tuckernuck Oxblood Satin Molly Heels" /></a>
-              <p class="gift-name">Tuckernuck Oxblood Satin Molly Heels</p>
-              <p class="gift-price">$245 at Tuckernuck</p>
-              <a class="gift-shop" href="https://mavely.app.link/VSIVglGRQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/6cVlWFFIQ8b" target="_blank" rel="noopener"><img src="https://us.boden.com/cdn/shop/files/25wxms_a1635_sil_d01.jpg?v=1761913348&amp;width=576" alt="Sparkle Tights, Silver" /></a>
-              <p class="gift-name">Sparkle Tights, Silver</p>
-              <p class="gift-price">$45 at Boden</p>
-              <a class="gift-shop" href="https://mavely.app.link/6cVlWFFIQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/7J4VImxRQ8b" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1776525_01.jpg?v=1795102682&width=576" alt="Tuckernuck Wine Silk Velvet Deja Pant" /></a>
-              <p class="gift-name">Tuckernuck Wine Silk Velvet Deja Pant</p>
-              <p class="gift-price">$248 at Tuckernuck</p>
-              <a class="gift-shop" href="https://mavely.app.link/7J4VImxRQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/wuVI4XeRQ8b" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1792345_01.jpg?v=1795531507&width=576" alt="Tuckernuck Black Sequin Tatum Pant" /></a>
-              <p class="gift-name">Tuckernuck Black Sequin Tatum Pant</p>
-              <p class="gift-price">$248 at Tuckernuck</p>
-              <a class="gift-shop" href="https://mavely.app.link/wuVI4XeRQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/2YpYb4PSQ8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/37039137-OR-016?wid=600" alt="Mango Rigid Necklace" /></a>
-              <p class="gift-name">Mango Rigid Necklace</p>
-              <p class="gift-price">$45.99 at Mango</p>
-              <a class="gift-shop" href="https://mavely.app.link/2YpYb4PSQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://www.thereformation.com/products/lydia-skirt/1318831IVO.html?dwvar_1318831IVO_color=IVO" target="_blank" rel="noopener"><img src="https://media.thereformation.com/image/upload/f_auto,q_auto:eco,dpr_auto/w_600/PRD-SFCC/1318831/IVORY/1318831.1.IVORY" alt="Reformation Lydia Skirt, Ivory" /></a>
-              <p class="gift-name">Reformation Lydia Skirt, Ivory</p>
-              <p class="gift-price">$248 at Reformation</p>
-              <a class="gift-shop" href="https://www.thereformation.com/products/lydia-skirt/1318831IVO.html?dwvar_1318831IVO_color=IVO" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/6hZJsvaKQ8b" target="_blank" rel="noopener"><img src="https://n.nordstrommedia.com/it/1e61fac0-a1f2-48cf-864b-7ca93ee0e1b1.jpeg?w=600&amp;h=900&amp;crop=pad" alt="High Heel Jungle Glitter Fishnet Tights" /></a>
-              <p class="gift-name">High Heel Jungle Glitter Fishnet Tights</p>
-              <p class="gift-price">$48 at Nordstrom</p>
-              <a class="gift-shop" href="https://mavely.app.link/6hZJsvaKQ8b" target="_blank" rel="noopener">Shop It</a>
             </div>
             <div class="gift-card">
               <a href="https://mavely.app.link/eYvWvmBIQ8b" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/0680/4619/2892/files/26wxms_d1833_red_m01_v4.jpg?v=1791200564&amp;width=576" alt="Faux Feather Velvet Dress, Beetroot Red" /></a>
@@ -3080,22 +2828,10 @@
               <a class="gift-shop" href="https://www.thereformation.com/products/darian-dress/1321021OLN.html?dwvar_1321021OLN_color=OLN" target="_blank" rel="noopener">Shop It</a>
             </div>
             <div class="gift-card">
-              <a href="https://www2.hm.com/en_us/productpage.1367471001.html" target="_blank" rel="noopener"><img src="https://image.hm.com/assets/hm/3d/85/3d85d2851dafb48a539ecd8bddde889330d5ecb9.jpg?imwidth=720" alt="Flared Pants, Brown" /></a>
-              <p class="gift-name">Flared Pants, Brown</p>
-              <p class="gift-price">$50.99 at H&amp;M</p>
-              <a class="gift-shop" href="https://www2.hm.com/en_us/productpage.1367471001.html" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
               <a href="https://mavely.app.link/vUkTBshRQ8b" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1770925_01.jpg?v=1795544136&width=576" alt="Tuckernuck Black Velvet Embellished Paley Mini Dress" /></a>
               <p class="gift-name">Tuckernuck Black Velvet Embellished Paley Mini Dress</p>
               <p class="gift-price">$288 at Tuckernuck</p>
               <a class="gift-shop" href="https://mavely.app.link/vUkTBshRQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/ZHRLOvERQ8b" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1726866_01.jpg?v=1791983801&width=576" alt="Tuckernuck Bordeaux Satin Touch 20 Tights" /></a>
-              <p class="gift-name">Tuckernuck Bordeaux Satin Touch 20 Tights</p>
-              <p class="gift-price">$55 at Tuckernuck</p>
-              <a class="gift-shop" href="https://mavely.app.link/ZHRLOvERQ8b" target="_blank" rel="noopener">Shop It</a>
             </div>
             <div class="gift-card">
               <a href="https://mavely.app.link/nfzggb6ST8b" target="_blank" rel="noopener"><img src="https://images.urbndata.com/is/image/Anthropologie/114425432_040_b?$a15-pdp-detail-shot$&fit=constrain&qlt=80&wid=640" alt="Hutch Feather Low Back Mini Dress" /></a>
@@ -3110,35 +2846,11 @@
               <a class="gift-shop" href="https://mavely.app.link/x7kAGYlRQ8b" target="_blank" rel="noopener">Shop It</a>
             </div>
             <div class="gift-card">
-              <a href="https://mavely.app.link/gLxqkXZJQ8b" target="_blank" rel="noopener"><img src="https://n.nordstrommedia.com/it/803d594d-c7d4-4f27-9828-06063d49f6ba.jpeg?w=600&amp;h=900&amp;crop=pad" alt="Mango Mushu Embroidered Velvet Crop Tank" /></a>
-              <p class="gift-name">Mango Mushu Embroidered Velvet Crop Tank</p>
-              <p class="gift-price">$59.99 at Nordstrom</p>
-              <a class="gift-shop" href="https://mavely.app.link/gLxqkXZJQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://www.thereformation.com/products/calista-kitten-heel-pump/1319518GPP.html?dwvar_1319518GPP_color=GPP" target="_blank" rel="noopener"><img src="https://media.thereformation.com/image/upload/f_auto,q_auto:eco,dpr_auto/w_600/PRD-SFCC/1319518/REGAL_SATIN/1319518.1.REGAL_SATIN" alt="Reformation Calista Kitten Heel Pump" /></a>
-              <p class="gift-name">Reformation Calista Kitten Heel Pump</p>
-              <p class="gift-price">$298 at Reformation</p>
-              <a class="gift-shop" href="https://www.thereformation.com/products/calista-kitten-heel-pump/1319518GPP.html?dwvar_1319518GPP_color=GPP" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
               <a href="https://mavely.app.link/KsnUvETJQ8b" target="_blank" rel="noopener"><img src="https://n.nordstrommedia.com/it/825841e5-b438-454f-9b8d-3cda9b4fc647.jpeg?w=600&amp;h=900&amp;crop=pad" alt="Princess Polly Miss Me Sequin Minidress" /></a>
               <p class="gift-name">Princess Polly Miss Me Sequin Minidress</p>
               <p class="gift-price">$63.75 at Nordstrom</p>
               <p class="gift-note">Can't go wrong with a little black sparkle dress.</p>
               <a class="gift-shop" href="https://mavely.app.link/KsnUvETJQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/9Su7KdyIQ8b" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/0680/4619/2892/files/26wwin_a2299_jad_m01.jpg?v=1788548099&amp;width=576" alt="Bow Detail Platforms, Scarab Green" /></a>
-              <p class="gift-name">Bow Detail Platforms, Scarab Green</p>
-              <p class="gift-price">$299 at Boden</p>
-              <a class="gift-shop" href="https://mavely.app.link/9Su7KdyIQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/yJfffguIQ8b" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/0680/4619/2892/files/26wwin_u0538_grn_m01_7217838b-6361-45b7-a782-b6c6ce022a5d.jpg?v=1788548099" alt="Velvet Waisted Jacket, Hunter Green" /></a>
-              <p class="gift-name">Velvet Waisted Jacket, Hunter Green</p>
-              <p class="gift-price">$320 at Boden</p>
-              <a class="gift-shop" href="https://mavely.app.link/yJfffguIQ8b" target="_blank" rel="noopener">Shop It</a>
             </div>
             <div class="gift-card">
               <a href="https://www2.hm.com/en_us/productpage.1372161001.html" target="_blank" rel="noopener"><img src="https://image.hm.com/assets/hm/63/39/63394285eec0f1b61cf1689ac67ecd30b33e46c1.jpg?imwidth=720" alt="Bow-Detail Jacket Dress" /></a>
@@ -3147,82 +2859,16 @@
               <a class="gift-shop" href="https://www2.hm.com/en_us/productpage.1372161001.html" target="_blank" rel="noopener">Shop It</a>
             </div>
             <div class="gift-card">
-              <a href="https://mavely.app.link/HUAEqnCIQ8b" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/0680/4619/2892/files/26wwin_u0538_bla_m01.jpg?v=1788548099&amp;width=576" alt="Velvet Waisted Jacket, Black" /></a>
-              <p class="gift-name">Velvet Waisted Jacket, Black</p>
-              <p class="gift-price">$320 at Boden</p>
-              <a class="gift-shop" href="https://mavely.app.link/HUAEqnCIQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/dyxMcjdRT8b" target="_blank" rel="noopener"><img src="https://www.jcrew.com/s7-img-facade/DA679_GR6147" alt="Swedish Stockings x J.Crew Tora Shimmery Tights in Vintage Elm" /></a>
-              <p class="gift-name">Swedish Stockings x J.Crew Tora Shimmery Tights in Vintage Elm</p>
-              <p class="gift-price">$69 at J.Crew</p>
-              <a class="gift-shop" href="https://mavely.app.link/dyxMcjdRT8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
               <a href="https://www.thereformation.com/products/cassara-dress/1321135UBR.html?dwvar_1321135UBR_color=UBR" target="_blank" rel="noopener"><img src="https://media.thereformation.com/image/upload/f_auto,q_auto:eco,dpr_auto/w_600/PRD-SFCC/1321135/UMBRA/1321135.1.UMBRA" alt="Reformation Cassara Dress, Umbra" /></a>
               <p class="gift-name">Reformation Cassara Dress, Umbra</p>
               <p class="gift-price">$328 at Reformation</p>
               <a class="gift-shop" href="https://www.thereformation.com/products/cassara-dress/1321135UBR.html?dwvar_1321135UBR_color=UBR" target="_blank" rel="noopener">Shop It</a>
             </div>
             <div class="gift-card">
-              <a href="https://www.thereformation.com/products/wyler-heeled-mule/1321049BFK.html?dwvar_1321049BFK_color=BFK" target="_blank" rel="noopener"><img src="https://media.thereformation.com/image/upload/f_auto,q_auto:eco,dpr_auto/w_600/PRD-SFCC/1321049/BLACK_SATIN_BLACK_FUR/1321049.1.BLACK_SATIN_BLACK_FUR" alt="Reformation Wyler Heeled Mule" /></a>
-              <p class="gift-name">Reformation Wyler Heeled Mule</p>
-              <p class="gift-price">$328 at Reformation</p>
-              <a class="gift-shop" href="https://www.thereformation.com/products/wyler-heeled-mule/1321049BFK.html?dwvar_1321049BFK_color=BFK" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/7oqVIX2JQ8b" target="_blank" rel="noopener"><img src="https://n.nordstrommedia.com/it/a5b18928-7ff8-4576-a060-b4ccab8ed210.jpeg?w=600&amp;h=900&amp;crop=pad" alt="Mango Beaded Embroidered Velvet Shorts" /></a>
-              <p class="gift-name">Mango Beaded Embroidered Velvet Shorts</p>
-              <p class="gift-price">$69.99 at Nordstrom</p>
-              <a class="gift-shop" href="https://mavely.app.link/7oqVIX2JQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
               <a href="https://www.thereformation.com/products/zoah-velvet-dress/1321031BLK.html?dwvar_1321031BLK_color=BLK" target="_blank" rel="noopener"><img src="https://media.thereformation.com/image/upload/f_auto,q_auto:eco,dpr_auto/w_600/PRD-SFCC/1321031/BLACK/1321031.1.BLACK" alt="Reformation Zoah Velvet Dress, Black" /></a>
               <p class="gift-name">Reformation Zoah Velvet Dress, Black</p>
               <p class="gift-price">$348 at Reformation</p>
               <a class="gift-shop" href="https://www.thereformation.com/products/zoah-velvet-dress/1321031BLK.html?dwvar_1321031BLK_color=BLK" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/ykorzsBRQ8b" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1754526_03.jpg?v=1790612553&width=576" alt="Tuckernuck Chestnut Cluster Earrings" /></a>
-              <p class="gift-name">Tuckernuck Chestnut Cluster Earrings</p>
-              <p class="gift-price">$78 at Tuckernuck</p>
-              <a class="gift-shop" href="https://mavely.app.link/ykorzsBRQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/tUAQvCjyT8b" target="_blank" rel="noopener"><img src="https://is8.revolveassets.com/images/p4/n/uv/LOEF-WZ618_V1.jpg" alt="Loeffler Randall Rio Kitten Heel in Cream" /></a>
-              <p class="gift-name">Loeffler Randall Rio Kitten Heel in Cream</p>
-              <p class="gift-price">$395 at REVOLVE</p>
-              <a class="gift-shop" href="https://mavely.app.link/tUAQvCjyT8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/dpuspzOJQ8b" target="_blank" rel="noopener"><img src="https://www.jcrew.com/s7-img-facade/DA232_BR8863" alt="Sequin Cardigan with Velvet Ties" /></a>
-              <p class="gift-name">Sequin Cardigan with Velvet Ties</p>
-              <p class="gift-price">$82.50 at J.Crew</p>
-              <a class="gift-shop" href="https://mavely.app.link/dpuspzOJQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://www.anntaylor.com/shoes/all-shoes/cata000020/pointy-toe-buckle-haircalf-slingback-pump/857563.html?dwvar_857563_color=6822" target="_blank" rel="noopener"><img src="https://assets.anntaylor.com/image/upload/w_600/AN/857563_6822" alt="Ann Taylor Pointy Toe Buckle Haircalf Slingback Pump" /></a>
-              <p class="gift-name">Ann Taylor Pointy Toe Buckle Haircalf Slingback Pump</p>
-              <p class="gift-price">$89 at Ann Taylor</p>
-              <a class="gift-shop" href="https://www.anntaylor.com/shoes/all-shoes/cata000020/pointy-toe-buckle-haircalf-slingback-pump/857563.html?dwvar_857563_color=6822" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/C1GxY2qIQ8b" target="_blank" rel="noopener"><img src="https://www.jcrew.com/s7-img-facade/CZ942_BK0001" alt="Beaded Tulle Skirt" /></a>
-              <p class="gift-name">Beaded Tulle Skirt</p>
-              <p class="gift-price">$98.50 at J.Crew</p>
-              <a class="gift-shop" href="https://mavely.app.link/C1GxY2qIQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/yxu3ZctIQ8b" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/0680/4619/2892/files/26wwin_t2253_khk_m01_v2.jpg?v=1791005483" alt="Lace Detail Top, Brunswick Green" /></a>
-              <p class="gift-name">Lace Detail Top, Brunswick Green</p>
-              <p class="gift-price">$99 at Boden</p>
-              <a class="gift-shop" href="https://mavely.app.link/yxu3ZctIQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://www.tanyataylor.com/products/natasha-jacket-dark-fig" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/2419/2713/files/NatashaJacketDarkFig_007.jpg?v=1788827789" alt="Tanya Taylor Natasha Top in Dark Fig" /></a>
-              <p class="gift-name">Tanya Taylor Natasha Top in Dark Fig</p>
-              <p class="gift-price">$417 at Tanya Taylor</p>
-              <a class="gift-shop" href="https://www.tanyataylor.com/products/natasha-jacket-dark-fig" target="_blank" rel="noopener">Shop It</a>
             </div>
             <div class="gift-card">
               <a href="https://mavely.app.link/t7LWjL9QQ8b" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1767605_01.jpg?v=1795792553&width=576" alt="Tuckernuck Mauve Velvet Embellished Viola Dress" /></a>
@@ -3237,28 +2883,10 @@
               <a class="gift-shop" href="https://mavely.app.link/DaP3PRjRQ8b" target="_blank" rel="noopener">Shop It</a>
             </div>
             <div class="gift-card">
-              <a href="https://mavely.app.link/kARW5l4HT8b" target="_blank" rel="noopener"><img src="https://images.bloomingdalesassets.com/is/image/BLM/products/0/optimized/16950180_fpx.tif" alt="Tanya Taylor Bethany Skirt in Cypress" /></a>
-              <p class="gift-name">Tanya Taylor Bethany Skirt in Cypress</p>
-              <p class="gift-price">$446.25 at Bloomingdale's</p>
-              <a class="gift-shop" href="https://mavely.app.link/kARW5l4HT8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
               <a href="https://mavely.app.link/9gfUvtoRQ8b" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1764791_01.jpg?v=1794236250&width=576" alt="Tuckernuck Black and Silver Embellished Jamie Dress" /></a>
               <p class="gift-name">Tuckernuck Black and Silver Embellished Jamie Dress</p>
               <p class="gift-price">$548 at Tuckernuck</p>
               <a class="gift-shop" href="https://mavely.app.link/9gfUvtoRQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://www.ferragamo.com/shop/us/en/sale/us-rtw-women-sale/us-en-tops-w/c-793949" target="_blank" rel="noopener"><img src="https://cdn.ferragamo.com/wcsstore/FerragamoCatalogAssetStore/images/products/793949/793949_00_preview_r20.jpg" alt="Ferragamo Sleeveless Top in Espresso" /></a>
-              <p class="gift-name">Ferragamo Sleeveless Top in Espresso</p>
-              <p class="gift-price">$595 at Ferragamo</p>
-              <a class="gift-shop" href="https://www.ferragamo.com/shop/us/en/sale/us-rtw-women-sale/us-en-tops-w/c-793949" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/y4LM6hQHT8b" target="_blank" rel="noopener"><img src="https://is8.revolveassets.com/images/p4/n/uv/CULG-WY486_V1.jpg" alt="Cult Gaia Mimi Top Handle in Java" /></a>
-              <p class="gift-name">Cult Gaia Mimi Top Handle in Java</p>
-              <p class="gift-price">$598 at REVOLVE</p>
-              <a class="gift-shop" href="https://mavely.app.link/y4LM6hQHT8b" target="_blank" rel="noopener">Shop It</a>
             </div>
             <div class="gift-card">
               <a href="https://mavely.app.link/Y570j30IQ8b" target="_blank" rel="noopener"><img src="https://editorialist.com/thumbnail/600/2026/10/047/243/432/47243432~black_1793266108128_0.webp?width=600&amp;quality=60" alt="Cynthia Rowley Cleo Embellished Strapless Mini Dress" /></a>
@@ -3291,34 +2919,10 @@
               <a class="gift-shop" href="https://mavely.app.link/6JMQuB3IQ8b" target="_blank" rel="noopener">Shop It</a>
             </div>
             <div class="gift-card">
-              <a href="https://ullajohnson.com/products/vina-taffeta-cropped-bustier-top-light-gold" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_VinaTaffetaCroppedBustierTop_PF260228_LIGHTGOLD_01_MAIN.jpg?v=1779887632" alt="Ulla Johnson Vina Taffeta Cropped Bustier Top in Light Gold" /></a>
-              <p class="gift-name">Ulla Johnson Vina Taffeta Cropped Bustier Top in Light Gold</p>
-              <p class="gift-price">$790 at Ulla Johnson</p>
-              <a class="gift-shop" href="https://ullajohnson.com/products/vina-taffeta-cropped-bustier-top-light-gold" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://ullajohnson.com/products/vendome-studded-kitten-heel-olive" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/0221/7797/2320/files/PF261024_VENDOMESTUDDEDKITTENHEEL_OLIVE_a_web.jpg?v=1778162600" alt="Ulla Johnson Vendome Studded Kitten Heel in Olive" /></a>
-              <p class="gift-name">Ulla Johnson Vendome Studded Kitten Heel in Olive</p>
-              <p class="gift-price">$790 at Ulla Johnson</p>
-              <a class="gift-shop" href="https://ullajohnson.com/products/vendome-studded-kitten-heel-olive" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
               <a href="https://mavely.app.link/Aq93jIZIQ8b" target="_blank" rel="noopener"><img src="https://editorialist.com/thumbnails/300/ml/2026/10/046/865/337/46865337~ink_1792260932146_0.webp" alt="Simkhai Renza Embellished Satin Mini Dress" /></a>
               <p class="gift-name">Simkhai Renza Embellished Satin Mini Dress</p>
               <p class="gift-price">$875 at Neiman Marcus</p>
               <a class="gift-shop" href="https://mavely.app.link/Aq93jIZIQ8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/AzMZjsRHT8b" target="_blank" rel="noopener"><img src="https://is8.revolveassets.com/images/p4/n/uv/ROFR-WY49_V1.jpg" alt="retrofete Lennox Bag in Amber" /></a>
-              <p class="gift-name">retrofete Lennox Bag in Amber</p>
-              <p class="gift-price">$998 at REVOLVE</p>
-              <a class="gift-shop" href="https://mavely.app.link/AzMZjsRHT8b" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
-              <a href="https://mavely.app.link/9RnDdvWHT8b" target="_blank" rel="noopener"><img src="https://media.bergdorfgoodman.com/f_auto,q_auto:low,ar_5:7,c_fill,dpr_2.0,w_720/01/bg_5703195_100602_m" alt="Manolo Blahnik 90mm BB Metallic Leather Pumps in Gold" /></a>
-              <p class="gift-name">Manolo Blahnik 90mm BB Metallic Leather Pumps in Gold</p>
-              <p class="gift-price">$1,515 at Bergdorf Goodman</p>
-              <a class="gift-shop" href="https://mavely.app.link/9RnDdvWHT8b" target="_blank" rel="noopener">Shop It</a>
             </div>
             <div class="gift-card">
               <a href="https://mavely.app.link/Yxz0PG9IQ8b" target="_blank" rel="noopener"><img src="https://cdn.saksfifthavenue.com/is/image/saks/0400027203323_GOLD?wid=600&amp;hei=800" alt="Rene Ruiz Floral Appliqué Jacquard Gown, Gold" /></a>
@@ -3327,19 +2931,470 @@
               <a class="gift-shop" href="https://mavely.app.link/Yxz0PG9IQ8b" target="_blank" rel="noopener">Shop It</a>
             </div>
             <div class="gift-card">
-              <a href="https://khaite.com/products/briar-top-in-bronze" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/1519/7996/files/BRIAR-TOP_BRONZE_2451343-711_GHOST.jpg?v=1784755365" alt="KHAITE Briar Top in Bronze" /></a>
-              <p class="gift-name">KHAITE Briar Top in Bronze</p>
-              <p class="gift-price">$2,200 at KHAITE</p>
-              <a class="gift-shop" href="https://khaite.com/products/briar-top-in-bronze" target="_blank" rel="noopener">Shop It</a>
-            </div>
-            <div class="gift-card">
               <a href="https://mavely.app.link/7joFto6IQ8b" target="_blank" rel="noopener"><img src="https://cdn.saksfifthavenue.com/is/image/saks/0400026990546_PLUM?wid=600&amp;hei=800" alt="Carolina Herrera Sequined Bow-Shoulder Gown, Plum" /></a>
               <p class="gift-name">Carolina Herrera Sequined Bow-Shoulder Gown, Plum</p>
               <p class="gift-price">$2,990 at Saks Fifth Avenue</p>
               <a class="gift-shop" href="https://mavely.app.link/7joFto6IQ8b" target="_blank" rel="noopener">Shop It</a>
             </div>
+            </div>
+          </div>
+          <div class="nye-section" id="nye-tops">
+            <h2>Tops</h2>
+            <div class="gift-grid" data-gift-grid="nye-tops">
+            <div class="gift-card">
+              <a href="https://mavely.app.link/wZeBiO6QT8b" target="_blank" rel="noopener"><img src="https://www.jcrew.com/s7-img-facade/DA054_GR0569" alt="J.Crew Embellished Tulle Short-Sleeve Top in Sagewood" /></a>
+              <p class="gift-name">J.Crew Embellished Tulle Short-Sleeve Top in Sagewood</p>
+              <p class="gift-price">$139.50 at J.Crew</p>
+              <a class="gift-shop" href="https://mavely.app.link/wZeBiO6QT8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/VxihrQiOQ8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/37039125-78-002?wid=600" alt="Mango Halter Top with Fringe and Sequins" /></a>
+              <p class="gift-name">Mango Halter Top with Fringe and Sequins</p>
+              <p class="gift-price">$69.99 at Mango</p>
+              <a class="gift-shop" href="https://mavely.app.link/VxihrQiOQ8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/97l3TakOQ8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/37039121-05-002?wid=600" alt="Mango Lace Blouse with Frog Fastenings" /></a>
+              <p class="gift-name">Mango Lace Blouse with Frog Fastenings</p>
+              <p class="gift-price">$89.99 at Mango</p>
+              <a class="gift-shop" href="https://mavely.app.link/97l3TakOQ8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/SohyYxk0T8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/37009142-05-002?wid=2048" alt="Mango Short-Sleeved Sequin Sweater in Ecru" /></a>
+              <p class="gift-name">Mango Short-Sleeved Sequin Sweater in Ecru</p>
+              <p class="gift-price">$69.99 at Mango</p>
+              <a class="gift-shop" href="https://mavely.app.link/SohyYxk0T8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/ktaiemr0T8b" target="_blank" rel="noopener"><img src="https://images.bloomingdalesassets.com/is/image/BLM/products/9/optimized/16554709_fpx.tif" alt="AQUA Sequin and Feather Trim Long Sleeve Top in Black" /></a>
+              <p class="gift-name">AQUA Sequin &amp; Feather Trim Long Sleeve Top in Black</p>
+              <p class="gift-price">$88.50 at Bloomingdale's (was $118)</p>
+              <a class="gift-shop" href="https://mavely.app.link/ktaiemr0T8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/UH7jjQnIQ8b" target="_blank" rel="noopener"><img src="https://www.jcrew.com/s7-img-facade/DA037_BK0001" alt="Embellished Tulle Tank Top" /></a>
+              <p class="gift-name">Embellished Tulle Tank Top</p>
+              <p class="gift-price">$114.50 at J.Crew</p>
+              <a class="gift-shop" href="https://mavely.app.link/UH7jjQnIQ8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://www2.hm.com/en_us/productpage.1320681001.html" target="_blank" rel="noopener"><img src="https://image.hm.com/assets/hm/d1/c3/d1c346201a889e5a90b9fd4ba54409e774615322.jpg?imwidth=2160" alt="Velvet Halterneck Top, Dark Brown" /></a>
+              <p class="gift-name">Velvet Halterneck Top, Dark Brown</p>
+              <p class="gift-price">$34.99 at H&amp;M</p>
+              <a class="gift-shop" href="https://www2.hm.com/en_us/productpage.1320681001.html" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://www2.hm.com/en_us/productpage.1368708001.html" target="_blank" rel="noopener"><img src="https://image.hm.com/assets/hm/a5/9a/a59a6318d833c57fe9f8b98a68c772e673c4d069.jpg?imwidth=1260" alt="Jacquard-Velvet Bandeau Top, Dark Beige Paisley" /></a>
+              <p class="gift-name">Jacquard-Velvet Bandeau Top, Dark Beige Paisley</p>
+              <p class="gift-price">$35.99 at H&amp;M</p>
+              <a class="gift-shop" href="https://www2.hm.com/en_us/productpage.1368708001.html" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/BJygj2oRR8b" target="_blank" rel="noopener">
+                <img src="https://media.stories.com/assets/005/b7/73/b77398d4af1c0ddf709366d560a3aa8a978442d2_xxl-1.jpg?imwidth=600" alt="&amp; Other Stories Embroidered Mohair-Blend Cardigan, Green" loading="lazy" />
+              </a>
+              <p class="gift-name">&amp; Other Stories Embroidered Mohair-Blend Cardigan, Green</p>
+              <p class="gift-price">$199 at &amp; Other Stories</p>
+              <a class="gift-shop" href="https://mavely.app.link/BJygj2oRR8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/7917vv6JQ8b" target="_blank" rel="noopener"><img src="https://n.nordstrommedia.com/it/2dd93bc0-5a18-401b-b84b-715f118d6974.jpeg?w=600&amp;h=900&amp;crop=pad" alt="All in Favor Velvet Faux Pearl Top" /></a>
+              <p class="gift-name">All in Favor Velvet Faux Pearl Top</p>
+              <p class="gift-price">$44.25 at Nordstrom</p>
+              <a class="gift-shop" href="https://mavely.app.link/7917vv6JQ8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/gLxqkXZJQ8b" target="_blank" rel="noopener"><img src="https://n.nordstrommedia.com/it/803d594d-c7d4-4f27-9828-06063d49f6ba.jpeg?w=600&amp;h=900&amp;crop=pad" alt="Mango Mushu Embroidered Velvet Crop Tank" /></a>
+              <p class="gift-name">Mango Mushu Embroidered Velvet Crop Tank</p>
+              <p class="gift-price">$59.99 at Nordstrom</p>
+              <a class="gift-shop" href="https://mavely.app.link/gLxqkXZJQ8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/yJfffguIQ8b" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/0680/4619/2892/files/26wwin_u0538_grn_m01_7217838b-6361-45b7-a782-b6c6ce022a5d.jpg?v=1788548099" alt="Velvet Waisted Jacket, Hunter Green" /></a>
+              <p class="gift-name">Velvet Waisted Jacket, Hunter Green</p>
+              <p class="gift-price">$320 at Boden</p>
+              <a class="gift-shop" href="https://mavely.app.link/yJfffguIQ8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/HUAEqnCIQ8b" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/0680/4619/2892/files/26wwin_u0538_bla_m01.jpg?v=1788548099&amp;width=576" alt="Velvet Waisted Jacket, Black" /></a>
+              <p class="gift-name">Velvet Waisted Jacket, Black</p>
+              <p class="gift-price">$320 at Boden</p>
+              <a class="gift-shop" href="https://mavely.app.link/HUAEqnCIQ8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/dpuspzOJQ8b" target="_blank" rel="noopener"><img src="https://www.jcrew.com/s7-img-facade/DA232_BR8863" alt="Sequin Cardigan with Velvet Ties" /></a>
+              <p class="gift-name">Sequin Cardigan with Velvet Ties</p>
+              <p class="gift-price">$82.50 at J.Crew</p>
+              <a class="gift-shop" href="https://mavely.app.link/dpuspzOJQ8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/yxu3ZctIQ8b" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/0680/4619/2892/files/26wwin_t2253_khk_m01_v2.jpg?v=1791005483" alt="Lace Detail Top, Brunswick Green" /></a>
+              <p class="gift-name">Lace Detail Top, Brunswick Green</p>
+              <p class="gift-price">$99 at Boden</p>
+              <a class="gift-shop" href="https://mavely.app.link/yxu3ZctIQ8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://www.tanyataylor.com/products/natasha-jacket-dark-fig" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/2419/2713/files/NatashaJacketDarkFig_007.jpg?v=1788827789" alt="Tanya Taylor Natasha Top in Dark Fig" /></a>
+              <p class="gift-name">Tanya Taylor Natasha Top in Dark Fig</p>
+              <p class="gift-price">$417 at Tanya Taylor</p>
+              <a class="gift-shop" href="https://www.tanyataylor.com/products/natasha-jacket-dark-fig" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://www.ferragamo.com/shop/us/en/sale/us-rtw-women-sale/us-en-tops-w/c-793949" target="_blank" rel="noopener"><img src="https://cdn.ferragamo.com/wcsstore/FerragamoCatalogAssetStore/images/products/793949/793949_00_preview_r20.jpg" alt="Ferragamo Sleeveless Top in Espresso" /></a>
+              <p class="gift-name">Ferragamo Sleeveless Top in Espresso</p>
+              <p class="gift-price">$595 at Ferragamo</p>
+              <a class="gift-shop" href="https://www.ferragamo.com/shop/us/en/sale/us-rtw-women-sale/us-en-tops-w/c-793949" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/y4LM6hQHT8b" target="_blank" rel="noopener"><img src="https://is8.revolveassets.com/images/p4/n/uv/CULG-WY486_V1.jpg" alt="Cult Gaia Mimi Top Handle in Java" /></a>
+              <p class="gift-name">Cult Gaia Mimi Top Handle in Java</p>
+              <p class="gift-price">$598 at REVOLVE</p>
+              <a class="gift-shop" href="https://mavely.app.link/y4LM6hQHT8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://ullajohnson.com/products/vina-taffeta-cropped-bustier-top-light-gold" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_VinaTaffetaCroppedBustierTop_PF260228_LIGHTGOLD_01_MAIN.jpg?v=1779887632" alt="Ulla Johnson Vina Taffeta Cropped Bustier Top in Light Gold" /></a>
+              <p class="gift-name">Ulla Johnson Vina Taffeta Cropped Bustier Top in Light Gold</p>
+              <p class="gift-price">$790 at Ulla Johnson</p>
+              <a class="gift-shop" href="https://ullajohnson.com/products/vina-taffeta-cropped-bustier-top-light-gold" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://khaite.com/products/briar-top-in-bronze" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/1519/7996/files/BRIAR-TOP_BRONZE_2451343-711_GHOST.jpg?v=1784755365" alt="KHAITE Briar Top in Bronze" /></a>
+              <p class="gift-name">KHAITE Briar Top in Bronze</p>
+              <p class="gift-price">$2,200 at KHAITE</p>
+              <a class="gift-shop" href="https://khaite.com/products/briar-top-in-bronze" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            </div>
+          </div>
+          <div class="nye-section" id="nye-bottoms">
+            <h2>Bottoms</h2>
+            <div class="gift-grid" data-gift-grid="nye-bottoms">
+            <div class="gift-card">
+              <a href="https://mavely.app.link/cJq7AAnOQ8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/37039129-43-002?wid=600" alt="Mango Paisley Velvet Trousers" /></a>
+              <p class="gift-name">Mango Paisley Velvet Trousers</p>
+              <p class="gift-price">$99.99 at Mango</p>
+              <a class="gift-shop" href="https://mavely.app.link/cJq7AAnOQ8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/rMvtDjiZT8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/37081392-32-002?wid=2048" alt="Mango Straight-Leg Trousers with Sequins in Chocolate" /></a>
+              <p class="gift-name">Mango Straight-Leg Trousers with Sequins in Chocolate</p>
+              <p class="gift-price">$35.99 at Mango (was $69.99)</p>
+              <a class="gift-shop" href="https://mavely.app.link/rMvtDjiZT8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/u2ZPi0WJQ8b" target="_blank" rel="noopener"><img src="https://n.nordstrommedia.com/it/aa5d55b8-3d9b-442d-a5f7-e40697707bbd.jpeg?w=600&amp;h=900&amp;crop=pad" alt="Mango Gems Sequin Lace Midi Skirt" /></a>
+              <p class="gift-name">Mango Gems Sequin Lace Midi Skirt</p>
+              <p class="gift-price">$129.99 at Nordstrom</p>
+              <a class="gift-shop" href="https://mavely.app.link/u2ZPi0WJQ8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/j016tIoOQ8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/37089115-99-002?wid=600" alt="Mango Sequin Lace Flare Trousers" /></a>
+              <p class="gift-name">Mango Sequin Lace Flare Trousers</p>
+              <p class="gift-price">$149.99 at Mango</p>
+              <a class="gift-shop" href="https://mavely.app.link/j016tIoOQ8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/J5UsGkhRT8b" target="_blank" rel="noopener"><img src="https://www.jcrew.com/s7-img-facade/CZ938_BK0001" alt="J.Crew Pleated Side-Sash Mini Skirt in Black Taffeta" /></a>
+              <p class="gift-name">J.Crew Pleated Side-Sash Mini Skirt in Black Taffeta</p>
+              <p class="gift-price">$188 at J.Crew</p>
+              <a class="gift-shop" href="https://mavely.app.link/J5UsGkhRT8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/5hZ0a7wIQ8b" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/0680/4619/2892/files/26wwin_r1026_grn_m01.jpg?v=1788548099&amp;width=576" alt="Canonbury Velvet Pants, Midnight Emerald" /></a>
+              <p class="gift-name">Canonbury Velvet Pants, Midnight Emerald</p>
+              <p class="gift-price">$199 at Boden</p>
+              <a class="gift-shop" href="https://mavely.app.link/5hZ0a7wIQ8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/7J4VImxRQ8b" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1776525_01.jpg?v=1795102682&width=576" alt="Tuckernuck Wine Silk Velvet Deja Pant" /></a>
+              <p class="gift-name">Tuckernuck Wine Silk Velvet Deja Pant</p>
+              <p class="gift-price">$248 at Tuckernuck</p>
+              <a class="gift-shop" href="https://mavely.app.link/7J4VImxRQ8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/wuVI4XeRQ8b" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1792345_01.jpg?v=1795531507&width=576" alt="Tuckernuck Black Sequin Tatum Pant" /></a>
+              <p class="gift-name">Tuckernuck Black Sequin Tatum Pant</p>
+              <p class="gift-price">$248 at Tuckernuck</p>
+              <a class="gift-shop" href="https://mavely.app.link/wuVI4XeRQ8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://www.thereformation.com/products/lydia-skirt/1318831IVO.html?dwvar_1318831IVO_color=IVO" target="_blank" rel="noopener"><img src="https://media.thereformation.com/image/upload/f_auto,q_auto:eco,dpr_auto/w_600/PRD-SFCC/1318831/IVORY/1318831.1.IVORY" alt="Reformation Lydia Skirt, Ivory" /></a>
+              <p class="gift-name">Reformation Lydia Skirt, Ivory</p>
+              <p class="gift-price">$248 at Reformation</p>
+              <a class="gift-shop" href="https://www.thereformation.com/products/lydia-skirt/1318831IVO.html?dwvar_1318831IVO_color=IVO" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://www2.hm.com/en_us/productpage.1367471001.html" target="_blank" rel="noopener"><img src="https://image.hm.com/assets/hm/3d/85/3d85d2851dafb48a539ecd8bddde889330d5ecb9.jpg?imwidth=720" alt="Flared Pants, Brown" /></a>
+              <p class="gift-name">Flared Pants, Brown</p>
+              <p class="gift-price">$50.99 at H&amp;M</p>
+              <a class="gift-shop" href="https://www2.hm.com/en_us/productpage.1367471001.html" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/7oqVIX2JQ8b" target="_blank" rel="noopener"><img src="https://n.nordstrommedia.com/it/a5b18928-7ff8-4576-a060-b4ccab8ed210.jpeg?w=600&amp;h=900&amp;crop=pad" alt="Mango Beaded Embroidered Velvet Shorts" /></a>
+              <p class="gift-name">Mango Beaded Embroidered Velvet Shorts</p>
+              <p class="gift-price">$69.99 at Nordstrom</p>
+              <a class="gift-shop" href="https://mavely.app.link/7oqVIX2JQ8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/C1GxY2qIQ8b" target="_blank" rel="noopener"><img src="https://www.jcrew.com/s7-img-facade/CZ942_BK0001" alt="Beaded Tulle Skirt" /></a>
+              <p class="gift-name">Beaded Tulle Skirt</p>
+              <p class="gift-price">$98.50 at J.Crew</p>
+              <a class="gift-shop" href="https://mavely.app.link/C1GxY2qIQ8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/kARW5l4HT8b" target="_blank" rel="noopener"><img src="https://images.bloomingdalesassets.com/is/image/BLM/products/0/optimized/16950180_fpx.tif" alt="Tanya Taylor Bethany Skirt in Cypress" /></a>
+              <p class="gift-name">Tanya Taylor Bethany Skirt in Cypress</p>
+              <p class="gift-price">$446.25 at Bloomingdale's</p>
+              <a class="gift-shop" href="https://mavely.app.link/kARW5l4HT8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            </div>
+          </div>
+          <div class="nye-section" id="nye-accessories">
+            <h2>Accessories</h2>
+            <div class="gift-grid" data-gift-grid="nye-accessories">
+            <div class="gift-card">
+              <a href="https://mavely.app.link/aa9nZ2RYT8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/47041352-78-052?wid=2048" alt="Mango Embroidered Beaded Handbag in Burgundy" /></a>
+              <p class="gift-name">Mango Embroidered Beaded Handbag in Burgundy</p>
+              <p class="gift-price">$89.99 at Mango</p>
+              <a class="gift-shop" href="https://mavely.app.link/aa9nZ2RYT8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/mg0M6smOQ8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/37097793-40-016?wid=600" alt="Mango Dangling Floral Earrings" /></a>
+              <p class="gift-name">Mango Dangling Floral Earrings</p>
+              <p class="gift-price">$45.99 at Mango</p>
+              <a class="gift-shop" href="https://mavely.app.link/mg0M6smOQ8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/vpGijlfQT8b" target="_blank" rel="noopener"><img src="https://scdn.speedsize.com/cff536aa-2ab9-4617-8a7d-9e6a76937e3f/tnuck.com/cdn/shop/files/ZNrfzJKPFHFksOx4nSdZt50TKitmr3dn-1.jpg?v=1763559396&width=1200" alt="Tuckernuck Crystal Bow Shoe Clips Set" /></a>
+              <p class="gift-name">Tuckernuck Crystal Bow Shoe Clips Set</p>
+              <p class="gift-price">$38 at Tuckernuck</p>
+              <a class="gift-shop" href="https://mavely.app.link/vpGijlfQT8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/FdGPTfLSQ8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/37077805-58-900?wid=600" alt="Mango Velvet Handbag with Metallic Detail" /></a>
+              <p class="gift-name">Mango Velvet Handbag with Metallic Detail</p>
+              <p class="gift-price">$69.99 at Mango</p>
+              <a class="gift-shop" href="https://mavely.app.link/FdGPTfLSQ8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/VBBLlLhRR8b" target="_blank" rel="noopener">
+                <img src="https://media.stories.com/assets/005/ab/2b/ab2ba150e43cb2686f8dd1469b614ee4d9d7bcb0_xxl-1.jpg?imwidth=600" alt="&amp; Other Stories Sculptural Stud Necklace, Silver" loading="lazy" />
+              </a>
+              <p class="gift-name">&amp; Other Stories Sculptural Stud Necklace, Silver</p>
+              <p class="gift-price">$59 at &amp; Other Stories</p>
+              <a class="gift-shop" href="https://mavely.app.link/VBBLlLhRR8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/jydzWxOSQ8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/37097921-30-900?wid=600" alt="Mango Faux Fur Collar with Tie Detail" /></a>
+              <p class="gift-name">Mango Faux Fur Collar with Tie Detail</p>
+              <p class="gift-price">$45.99 at Mango</p>
+              <a class="gift-shop" href="https://mavely.app.link/jydzWxOSQ8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/CBEkj9mZT8b" target="_blank" rel="noopener"><img src="https://n.nordstrommedia.com/it/11bf2dce-3ae1-4451-a012-f7dfd4165c9f.jpeg?w=780&h=1170&crop=pad&trim=color" alt="Dolce Vita Evelisep Gold Sequin Bag" /></a>
+              <p class="gift-name">Dolce Vita Evelisep Gold Sequin Bag</p>
+              <p class="gift-price">$98 at Nordstrom</p>
+              <a class="gift-shop" href="https://mavely.app.link/CBEkj9mZT8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/hUDanAjZT8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/47051376-99-052?wid=2048" alt="Mango Beaded Floral Crossbody Bag in Black" /></a>
+              <p class="gift-name">Mango Beaded Floral Crossbody Bag in Black</p>
+              <p class="gift-price">$59.99 at Mango (was $79.99)</p>
+              <a class="gift-shop" href="https://mavely.app.link/hUDanAjZT8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/kDNi7hb0T8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/47061387-OR-900?wid=2048" alt="Mango Faceted Crystal Ring in Gold" /></a>
+              <p class="gift-name">Mango Faceted Crystal Ring in Gold</p>
+              <p class="gift-price">$29.99 at Mango</p>
+              <a class="gift-shop" href="https://mavely.app.link/kDNi7hb0T8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/s75vIo9QT8b" target="_blank" rel="noopener"><img src="https://www.jcrew.com/s7-img-facade/BN191_BK0001" alt="J.Crew Swiss-Dot Tights in Black" /></a>
+              <p class="gift-name">J.Crew Swiss-Dot Tights in Black</p>
+              <p class="gift-price">$24.50 at J.Crew</p>
+              <a class="gift-shop" href="https://mavely.app.link/s75vIo9QT8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/LeQRuNvST8b" target="_blank" rel="noopener"><img src="https://is8.revolveassets.com/images/p4/n/uv/ETTI-WL1314_V1.jpg" alt="Ettika Square Hoops in Silver" /></a>
+              <p class="gift-name">Ettika Square Hoops in Silver</p>
+              <p class="gift-price">$35 at REVOLVE</p>
+              <a class="gift-shop" href="https://mavely.app.link/LeQRuNvST8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/SqbXl3QSQ8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/47061473-OR-900?wid=600" alt="Mango Combined Long Earrings" /></a>
+              <p class="gift-name">Mango Combined Long Earrings</p>
+              <p class="gift-price">$35.99 at Mango</p>
+              <a class="gift-shop" href="https://mavely.app.link/SqbXl3QSQ8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/xjHbfBzRQ8b" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1754530_03.jpg?v=1790605590&width=576" alt="Tuckernuck Sapphire and Crystal Collar Necklace" /></a>
+              <p class="gift-name">Tuckernuck Sapphire and Crystal Collar Necklace</p>
+              <p class="gift-price">$238 at Tuckernuck</p>
+              <a class="gift-shop" href="https://mavely.app.link/xjHbfBzRQ8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/6cVlWFFIQ8b" target="_blank" rel="noopener"><img src="https://us.boden.com/cdn/shop/files/25wxms_a1635_sil_d01.jpg?v=1761913348&amp;width=576" alt="Sparkle Tights, Silver" /></a>
+              <p class="gift-name">Sparkle Tights, Silver</p>
+              <p class="gift-price">$45 at Boden</p>
+              <a class="gift-shop" href="https://mavely.app.link/6cVlWFFIQ8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/2YpYb4PSQ8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/37039137-OR-016?wid=600" alt="Mango Rigid Necklace" /></a>
+              <p class="gift-name">Mango Rigid Necklace</p>
+              <p class="gift-price">$45.99 at Mango</p>
+              <a class="gift-shop" href="https://mavely.app.link/2YpYb4PSQ8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/ZHRLOvERQ8b" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1726866_01.jpg?v=1791983801&width=576" alt="Tuckernuck Bordeaux Satin Touch 20 Tights" /></a>
+              <p class="gift-name">Tuckernuck Bordeaux Satin Touch 20 Tights</p>
+              <p class="gift-price">$55 at Tuckernuck</p>
+              <a class="gift-shop" href="https://mavely.app.link/ZHRLOvERQ8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/dyxMcjdRT8b" target="_blank" rel="noopener"><img src="https://www.jcrew.com/s7-img-facade/DA679_GR6147" alt="Swedish Stockings x J.Crew Tora Shimmery Tights in Vintage Elm" /></a>
+              <p class="gift-name">Swedish Stockings x J.Crew Tora Shimmery Tights in Vintage Elm</p>
+              <p class="gift-price">$69 at J.Crew</p>
+              <a class="gift-shop" href="https://mavely.app.link/dyxMcjdRT8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/ykorzsBRQ8b" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1754526_03.jpg?v=1790612553&width=576" alt="Tuckernuck Chestnut Cluster Earrings" /></a>
+              <p class="gift-name">Tuckernuck Chestnut Cluster Earrings</p>
+              <p class="gift-price">$78 at Tuckernuck</p>
+              <a class="gift-shop" href="https://mavely.app.link/ykorzsBRQ8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/AzMZjsRHT8b" target="_blank" rel="noopener"><img src="https://is8.revolveassets.com/images/p4/n/uv/ROFR-WY49_V1.jpg" alt="retrofete Lennox Bag in Amber" /></a>
+              <p class="gift-name">retrofete Lennox Bag in Amber</p>
+              <p class="gift-price">$998 at REVOLVE</p>
+              <a class="gift-shop" href="https://mavely.app.link/AzMZjsRHT8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            </div>
+          </div>
+          <div class="nye-section" id="nye-shoes">
+            <h2>Shoes</h2>
+            <div class="gift-grid" data-gift-grid="nye-shoes">
+            <div class="gift-card">
+              <a href="https://mavely.app.link/kSEeNZdRQ8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/37047914-99-900?wid=600" alt="Mango Satin Bow Heeled Shoe" /></a>
+              <p class="gift-name">Mango Satin Bow Heeled Shoe</p>
+              <p class="gift-price">$69.99 at Mango</p>
+              <a class="gift-shop" href="https://mavely.app.link/kSEeNZdRQ8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/dtOMsmbRQ8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/37017926-99-016?wid=600" alt="Mango Embellished Heeled Shoes" /></a>
+              <p class="gift-name">Mango Embellished Heeled Shoes</p>
+              <p class="gift-price">$79.99 at Mango</p>
+              <p class="gift-note">these look expensive!</p>
+              <a class="gift-shop" href="https://mavely.app.link/dtOMsmbRQ8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/rtIdzXSHT8b" target="_blank" rel="noopener"><img src="https://slimages.macysassets.com/is/image/MCY/products/9/optimized/38593269_fpx.tif" alt="Sam Edelman Bianka Slingback Pumps in Amber Gold" /></a>
+              <p class="gift-name">Sam Edelman Bianka Slingback Pumps in Amber Gold</p>
+              <p class="gift-price">$90 at Macy's</p>
+              <a class="gift-shop" href="https://mavely.app.link/rtIdzXSHT8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/zqiYLklOQ8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/37037928-99-900?wid=600" alt="Mango Velvet Heel Sandals" /></a>
+              <p class="gift-name">Mango Velvet Heel Sandals</p>
+              <p class="gift-price">$99.99 at Mango</p>
+              <a class="gift-shop" href="https://mavely.app.link/zqiYLklOQ8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/wbqmoVHSQ8b" target="_blank" rel="noopener"><img src="https://media.mango.com/is/image/punto/37097795-32-016?wid=600" alt="Mango High Heel Shoe with Rhinestone Detail" /></a>
+              <p class="gift-name">Mango High Heel Shoe with Rhinestone Detail</p>
+              <p class="gift-price">$89.99 at Mango</p>
+              <a class="gift-shop" href="https://mavely.app.link/wbqmoVHSQ8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/xQlMd5DSQ8b" target="_blank" rel="noopener"><img src="https://assets.loft.com/image/upload/w_600/LO/711892_9998" alt="LOFT Floral Brocade Slingback Kitten Heels" /></a>
+              <p class="gift-name">LOFT Floral Brocade Slingback Kitten Heels</p>
+              <p class="gift-price">$42.51 at LOFT</p>
+              <a class="gift-shop" href="https://mavely.app.link/xQlMd5DSQ8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/cpvTfqXST8b" target="_blank" rel="noopener"><img src="https://is8.revolveassets.com/images/p4/n/uv/FORL-WZ12_V1.jpg" alt="For Love & Lemons Starfall Beaded Mule in Blue" /></a>
+              <p class="gift-name">For Love & Lemons Starfall Beaded Mule in Blue</p>
+              <p class="gift-price">$259 at REVOLVE</p>
+              <a class="gift-shop" href="https://mavely.app.link/cpvTfqXST8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/ryzPHrlyT8b" target="_blank" rel="noopener"><img src="https://is8.revolveassets.com/images/p4/n/uv/SCHU-WZ1820_V1.jpg" alt="Schutz Paola Mid Pump in Pale Khaki" /></a>
+              <p class="gift-name">Schutz Paola Mid Pump in Pale Khaki</p>
+              <p class="gift-price">$149 at REVOLVE</p>
+              <a class="gift-shop" href="https://mavely.app.link/ryzPHrlyT8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/jPwX43nyT8b" target="_blank" rel="noopener"><img src="https://is8.revolveassets.com/images/p4/n/uv/SCHU-WZ1870_V1.jpg" alt="Schutz Paola Mid Pump in Natural" /></a>
+              <p class="gift-name">Schutz Paola Mid Pump in Natural</p>
+              <p class="gift-price">$178 at REVOLVE</p>
+              <a class="gift-shop" href="https://mavely.app.link/jPwX43nyT8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/VSIVglGRQ8b" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/0630/4999/0366/files/1730587_03.jpg?v=1790950198&width=576" alt="Tuckernuck Oxblood Satin Molly Heels" /></a>
+              <p class="gift-name">Tuckernuck Oxblood Satin Molly Heels</p>
+              <p class="gift-price">$245 at Tuckernuck</p>
+              <a class="gift-shop" href="https://mavely.app.link/VSIVglGRQ8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/6hZJsvaKQ8b" target="_blank" rel="noopener"><img src="https://n.nordstrommedia.com/it/1e61fac0-a1f2-48cf-864b-7ca93ee0e1b1.jpeg?w=600&amp;h=900&amp;crop=pad" alt="High Heel Jungle Glitter Fishnet Tights" /></a>
+              <p class="gift-name">High Heel Jungle Glitter Fishnet Tights</p>
+              <p class="gift-price">$48 at Nordstrom</p>
+              <a class="gift-shop" href="https://mavely.app.link/6hZJsvaKQ8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://www.thereformation.com/products/calista-kitten-heel-pump/1319518GPP.html?dwvar_1319518GPP_color=GPP" target="_blank" rel="noopener"><img src="https://media.thereformation.com/image/upload/f_auto,q_auto:eco,dpr_auto/w_600/PRD-SFCC/1319518/REGAL_SATIN/1319518.1.REGAL_SATIN" alt="Reformation Calista Kitten Heel Pump" /></a>
+              <p class="gift-name">Reformation Calista Kitten Heel Pump</p>
+              <p class="gift-price">$298 at Reformation</p>
+              <a class="gift-shop" href="https://www.thereformation.com/products/calista-kitten-heel-pump/1319518GPP.html?dwvar_1319518GPP_color=GPP" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/9Su7KdyIQ8b" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/0680/4619/2892/files/26wwin_a2299_jad_m01.jpg?v=1788548099&amp;width=576" alt="Bow Detail Platforms, Scarab Green" /></a>
+              <p class="gift-name">Bow Detail Platforms, Scarab Green</p>
+              <p class="gift-price">$299 at Boden</p>
+              <a class="gift-shop" href="https://mavely.app.link/9Su7KdyIQ8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://www.thereformation.com/products/wyler-heeled-mule/1321049BFK.html?dwvar_1321049BFK_color=BFK" target="_blank" rel="noopener"><img src="https://media.thereformation.com/image/upload/f_auto,q_auto:eco,dpr_auto/w_600/PRD-SFCC/1321049/BLACK_SATIN_BLACK_FUR/1321049.1.BLACK_SATIN_BLACK_FUR" alt="Reformation Wyler Heeled Mule" /></a>
+              <p class="gift-name">Reformation Wyler Heeled Mule</p>
+              <p class="gift-price">$328 at Reformation</p>
+              <a class="gift-shop" href="https://www.thereformation.com/products/wyler-heeled-mule/1321049BFK.html?dwvar_1321049BFK_color=BFK" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/tUAQvCjyT8b" target="_blank" rel="noopener"><img src="https://is8.revolveassets.com/images/p4/n/uv/LOEF-WZ618_V1.jpg" alt="Loeffler Randall Rio Kitten Heel in Cream" /></a>
+              <p class="gift-name">Loeffler Randall Rio Kitten Heel in Cream</p>
+              <p class="gift-price">$395 at REVOLVE</p>
+              <a class="gift-shop" href="https://mavely.app.link/tUAQvCjyT8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://www.anntaylor.com/shoes/all-shoes/cata000020/pointy-toe-buckle-haircalf-slingback-pump/857563.html?dwvar_857563_color=6822" target="_blank" rel="noopener"><img src="https://assets.anntaylor.com/image/upload/w_600/AN/857563_6822" alt="Ann Taylor Pointy Toe Buckle Haircalf Slingback Pump" /></a>
+              <p class="gift-name">Ann Taylor Pointy Toe Buckle Haircalf Slingback Pump</p>
+              <p class="gift-price">$89 at Ann Taylor</p>
+              <a class="gift-shop" href="https://www.anntaylor.com/shoes/all-shoes/cata000020/pointy-toe-buckle-haircalf-slingback-pump/857563.html?dwvar_857563_color=6822" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://ullajohnson.com/products/vendome-studded-kitten-heel-olive" target="_blank" rel="noopener"><img src="https://cdn.shopify.com/s/files/1/0221/7797/2320/files/PF261024_VENDOMESTUDDEDKITTENHEEL_OLIVE_a_web.jpg?v=1778162600" alt="Ulla Johnson Vendome Studded Kitten Heel in Olive" /></a>
+              <p class="gift-name">Ulla Johnson Vendome Studded Kitten Heel in Olive</p>
+              <p class="gift-price">$790 at Ulla Johnson</p>
+              <a class="gift-shop" href="https://ullajohnson.com/products/vendome-studded-kitten-heel-olive" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            <div class="gift-card">
+              <a href="https://mavely.app.link/9RnDdvWHT8b" target="_blank" rel="noopener"><img src="https://media.bergdorfgoodman.com/f_auto,q_auto:low,ar_5:7,c_fill,dpr_2.0,w_720/01/bg_5703195_100602_m" alt="Manolo Blahnik 90mm BB Metallic Leather Pumps in Gold" /></a>
+              <p class="gift-name">Manolo Blahnik 90mm BB Metallic Leather Pumps in Gold</p>
+              <p class="gift-price">$1,515 at Bergdorf Goodman</p>
+              <a class="gift-shop" href="https://mavely.app.link/9RnDdvWHT8b" target="_blank" rel="noopener">Shop It</a>
+            </div>
+            </div>
           </div>
           <p class="gift-note">Some links on this page are affiliate links, which means I may earn a small commission if you shop through them, at no extra cost to you. Thank you for supporting Cora Pelton Design.</p>
+        </div>
+      </section>
+
+      <section class="view" id="view-search" aria-label="Search results" hidden>
+        <div class="gift-wrap">
+          <div class="gift-head">
+            <p class="caps">Search</p>
+            <h1 id="search-title">Search <em>results.</em></h1>
+            <p id="search-count"></p>
+          </div>
+          <div class="gift-grid" id="search-grid"></div>
         </div>
       </section>
     </main>
@@ -3459,6 +3514,36 @@
             sortGifts(this.getAttribute("data-gift-sort"));
           });
         }
+
+
+        var jumpLinks=document.querySelectorAll("[data-nye-jump]");
+        for(var jl=0;jl<jumpLinks.length;jl++){jumpLinks[jl].addEventListener("click",function(ev){ev.preventDefault();var t=document.getElementById(this.getAttribute("data-nye-jump"));if(t)t.scrollIntoView({behavior:"smooth"});});}
+        /* ---------- Site search ---------- */
+        var searchForm=document.getElementById("site-search");
+        var searchInput=document.getElementById("site-search-input");
+        var searchView=document.getElementById("view-search");
+        var searchGrid=document.getElementById("search-grid");
+        function runSearch(q){
+          q=(q||"").trim().toLowerCase(); if(!q) return;
+          var all=document.querySelectorAll(".gift-card");
+          searchGrid.innerHTML=""; var seen={},count=0;
+          for(var i=0;i<all.length;i++){
+            if(all[i].closest("#view-search")) continue;
+            var txt=all[i].textContent.toLowerCase();
+            if(txt.indexOf(q)>-1){
+              var nm=(all[i].querySelector(".gift-name")||{}).textContent||txt;
+              if(seen[nm]) continue; seen[nm]=1;
+              searchGrid.appendChild(all[i].cloneNode(true)); count++;
+            }
+          }
+          document.getElementById("search-title").innerHTML="Results for <em>"+q.replace(/</g,"&lt;")+"</em>";
+          document.getElementById("search-count").textContent=count?count+(count===1?" find":" finds"):"No finds matched — try another word.";
+          var views=document.querySelectorAll(".view");
+          for(var v=0;v<views.length;v++) views[v].hidden=true;
+          searchView.hidden=false; window.scrollTo(0,0);
+        }
+        if(searchForm){searchForm.addEventListener("submit",function(ev){ev.preventDefault();runSearch(searchInput.value);});
+        searchInput.addEventListener("input",function(){if(searchInput.value.trim().length>1)runSearch(searchInput.value);});}
 
         /* ---------- Inquiry form -> email ---------- */
         var form = document.getElementById("inquiry-form");

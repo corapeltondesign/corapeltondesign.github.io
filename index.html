@@ -602,7 +602,7 @@
               <a class="gift-shop" href="https://mavely.app.link/TCenwK3AV8b" target="_blank" rel="noopener">Shop It</a>
             </div>
 
-            <div class="gift-card">
+            <div class="gift-card" id="cosmetic-bag">
               <a href="https://mavely.app.link/XmKz74FAV8b" target="_blank" rel="noopener"><img src="https://cdn.modesens.com/media/279479827?w=800" alt="House of Murphy Cosmetic Bag" /></a>
               <p class="gift-name">House of Murphy Embroidered Velvet Cosmetic Bag, Blue Moss Trees</p>
               <p class="gift-price">$46 <s>$65</s> at Wolf &amp; Badger</p>
@@ -3861,7 +3861,7 @@
         var nyeView = document.getElementById("view-nye-lookbook");
 
         function currentRoute() {
-          var h = window.location.hash.replace("#", ""); if (h === "get-in-touch" || h === "inquiry") return "inquiry"; if (h === "gift-ideas") return "gift-ideas"; if (h === "coras-favorites") return "coras-favorites"; if (h.indexOf("nye-lookbook")===0) return "nye-lookbook"; return "home";
+          var h = window.location.hash.replace("#", ""); if (h === "get-in-touch" || h === "inquiry") return "inquiry"; if (h === "gift-ideas") return "gift-ideas"; if (h.indexOf("coras-favorites")===0) return "coras-favorites"; if (h.indexOf("nye-lookbook")===0) return "nye-lookbook"; return "home";
         }
 
         function render() {

@@ -347,6 +347,7 @@
 
 
       .section-search { display:flex; justify-content:center; margin:16px 0 4px; }
+      .search-toggle { font:inherit; font-size:1.3rem; line-height:1; width:40px; height:40px; border-radius:999px; border:1px solid #cfc8b6; background:#fff; color:#33302a; cursor:pointer; }
       .section-search input { font:inherit; font-size:.95rem; padding:9px 16px; border:1px solid #cfc8b6; border-radius:999px; background:#fff; color:#33302a; width:min(340px,85vw); text-align:center; }
       .filter-bar { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin:18px 0 6px; }
       .filter-bar button { font:inherit; font-size:.78rem; text-transform:uppercase; letter-spacing:.16em; color:#33302a; background:#fff; border:1px solid #cfc8b6; border-radius:999px; padding:8px 16px; cursor:pointer; }
@@ -519,7 +520,8 @@
             <p>Pretty things I actually love, for the people you love. Tap a pick to shop it.</p>
           </div>
           <form class="section-search" role="search">
-            <input type="search" placeholder="Search this page…" aria-label="Search this page" />
+            <button type="button" class="search-toggle" aria-label="Search this page">⌕</button>
+            <input type="search" placeholder="Search color, style, brand…" aria-label="Search this page" hidden />
           </form>
 
           <nav class="gift-tabs" aria-label="Gift guide sections">
@@ -2568,7 +2570,8 @@
             <p>All in one place. Tap a pick to shop it.</p>
           </div>
           <form class="section-search" role="search">
-            <input type="search" placeholder="Search this page…" aria-label="Search this page" />
+            <button type="button" class="search-toggle" aria-label="Search this page">⌕</button>
+            <input type="search" placeholder="Search color, style, brand…" aria-label="Search this page" hidden />
           </form>
 
           <nav class="filter-bar" data-filter-bar="favorites" aria-label="Filter favorites">
@@ -2808,7 +2811,8 @@
             <p>Outfits I&rsquo;m loving for the night. Tap a pick to shop it.</p>
           </div>
           <form class="section-search" role="search">
-            <input type="search" placeholder="Search this page…" aria-label="Search this page" />
+            <button type="button" class="search-toggle" aria-label="Search this page">⌕</button>
+            <input type="search" placeholder="Search color, style, brand…" aria-label="Search this page" hidden />
           </form>
           <nav class="filter-bar" data-filter-bar="nye" aria-label="Filter New Year's Eve">
             <button type="button" data-filter="all" aria-pressed="true">All</button>
@@ -3670,6 +3674,8 @@
         document.querySelectorAll(".section-search").forEach(function(form){
           var input=form.querySelector("input");
           form.addEventListener("submit",function(e){e.preventDefault();});
+          form.querySelector(".search-toggle").addEventListener("click",function(){ input.hidden=!input.hidden; if(!input.hidden) input.focus(); else {input.value=""; input.dispatchEvent(new Event("input"));} });
+
           input.addEventListener("input",function(){
             var q=input.value.trim().toLowerCase();
             var view=form.closest(".view");
